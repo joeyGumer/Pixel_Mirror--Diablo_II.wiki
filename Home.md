@@ -1,4 +1,4 @@
-![Pixel mirror logo](https://drive.google.com/open?id=0B9qKspr9frSTQVV1bk44RzNvWG8)
+![Pixel mirror logo](https://pbs.twimg.com/profile_images/701461671727001600/J1feUdvK.png)
 
 # INDEX
 
