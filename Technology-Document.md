@@ -17,4 +17,14 @@
 
 ###5.Organization of functions###
 
+##Target Hardware##
 
+##Performance budgets##
+
+##Branching policy##
+
+##Version list##
+
+##Changelist##
+
+##Build delivery method##
