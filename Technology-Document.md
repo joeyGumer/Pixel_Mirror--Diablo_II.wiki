@@ -9,9 +9,28 @@
 
 ###1.Classes###
 
+The first letter of the name of a class is an uppercase. Some classes may have a prefix before the name, so it can give some information about what kind of class it is, in that case, the prefix doesn't go with an uppercase, but after it, at the beginning of the original name, it will do so.
+
+_Example:_
+* Class Weapon , and then, class wpnLongSword. 
+* At this example, it will be a Polymorphism being applied: there are lots of different types of weapons, so there's an original class "Weapon" and then, every weapon inherits from this class, so each weapon class will have the "wpn-" prefix showing that it's a weapon, an because it's a prefix it doesn't begin with uppercase until it begins the weapon's name, that in this case is "LongSword".
+
+
 ###2.Methods and Functions###
 
+The beginning of the function's name goes in uppercase. If this name is composed by more than one word, these will be all togheter without any separation between them, and the beginning of each word goes in uppercase.
+
+_Example:_
+* void BestFunctionOfTheGame();
+* As it's seen, the function name is "Best function of the game", an because it'ss composed by more than one word, these all go together being separated only by the first letter of each word that goes in uppercase.
+
 ###3.Attributes and variables###
+
+The name of a variable will always be written in lowercase, and if it composed by more than one word, these will be separated by a low bar "_".
+
+_Example:_
+* bool example_of_variable;
+* As it's seen, the variable's name is "example of variable" and because it's composed by more than one word, these go separated by a low bar, and  they are always in lowercase.
 
 ###4.Declaration of variables###
 
