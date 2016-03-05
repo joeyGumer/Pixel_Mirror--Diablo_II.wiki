@@ -34,7 +34,29 @@ _Example:_
 
 ###4.Declaration of variables###
 
+When there's a group of variables of a class being declared, they have to be aligned.
+
+_Example:_
+
+Wrong:
+
+     int variable1;
+     double variable2;
+     char variable3;
+
+Right:
+
+     int        variable1;
+     double     variable2;
+     char       variable3;
+
 ###5.Organization of functions###
+
+If there are lots of code lines dispersed inside a function's definition, so it looks chaotic, divide and regroup these code lines, in new methods accodring to it's functionality. This way, we can have a more clear and organized code, an get an easy way to navigate through the code, knwoing where to find anything easily.
+
+_Example:_
+
+* We are creating all the scene in one single method called Start(), and we have the code in that method all messy, so we divide this code in smaller methods, for example, those lines of code that create the building go in one single method called CreateBuilding(), and this method replaces those lines of code at the Start() method. 
 
 ##Target Hardware##
 
