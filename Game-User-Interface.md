@@ -84,3 +84,4 @@
 
 ## Additional comments
 In addition to all of these components, the Diablo II's user interface also contains windows that display the name and the information of the objects found by the player, aside from the dialogues of the non-playable characters. The mouse has also different aspects that change in order to the action the player is making.
+[[Return to the home page|Home]]
