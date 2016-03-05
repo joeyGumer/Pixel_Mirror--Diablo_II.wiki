@@ -6,3 +6,7 @@
 * Powerful characters
 * Blood
 
+
+
+[[Return to the home page|Home]]
+
