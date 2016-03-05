@@ -3,7 +3,7 @@
 ##UML##
 
 ###Scene manager###
-![Scene Manager UML](https://github.com/joeyGumer/STL_Test/blob/master/STL_Test/SceneManagerUML.png?raw=true)
+![Scene Manager UML](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Tech%20Document/SceneManagerUML.png?raw=true)
 
 ##Code Style##
 
