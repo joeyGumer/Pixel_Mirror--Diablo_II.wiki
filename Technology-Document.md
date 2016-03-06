@@ -64,8 +64,20 @@ _Example:_
 
 ##Branching policy##
 
+We will do use of the branching system, but under certain conditions:
+
+* We won't use the branches with the purpose of modifying code apart from the master branch, because this would cause problems when merging. Maybe we use this system for an exception case where someone wants to try to code something that can be very risky, but unless it's totally necessary, we will just use the master branch for programming.
+
+* We will use the branches for other purposes relative to this repository, for example, a branch for the wiki images (because these can only be used at the wiki if they are uploaded on internet), or for the reposetory page. Any other purpose that is apart from programming can have a branch, because there won't be need to merge anything, is just to have some thing that doesn't form part of the code at the repository.
+
 ##Version list##
 
+Here will be listed all the changes made on every version
+
+###Version 0.1###
+###Version 0.2###
+###Version 0.2###
+###Version 0.2###
 ##Changelist##
 
 ##Build delivery method##
