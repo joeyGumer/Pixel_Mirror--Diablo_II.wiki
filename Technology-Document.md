@@ -63,6 +63,17 @@ _Example:_
 
 * We are creating all the scene in one single method called Start(), and we have the code in that method all messy, so we divide this code in smaller methods, for example, those lines of code that create the building go in one single method called CreateBuilding(), and this method replaces those lines of code at the Start() method. 
 
+
+###6.Comentaries###
+
+There are these kinds of comentaries:
+
+* Normal comentaries that are along all the code, wich make a short definition of what a function does, or remark the functionality of a block of code. These comentaries stay when the code is finished.
+
+* //NOTE : these comentaries are put before a function that still has to be finishied, or to advised or give indications to the other programmers. These comentaries have to disappear when the code is finished, but not in a urgent way.
+
+* //WARNING : these comentaries indicates that there's something that has to be changed urgently. It can be something that has been used temporaly but is not good for the final code, something that creates a big bug, or a memory leak,... These comentaries have to disappear when the code is finished, and what they indicate have to be changed urgently.
+
 ##Target Hardware##
 
 ##Performance budgets##
