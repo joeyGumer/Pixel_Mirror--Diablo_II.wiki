@@ -15,6 +15,11 @@ _Example:_
 * Class Weapon , and then, class wpnLongSword. 
 * At this example, it will be a Polymorphism being applied: there are lots of different types of weapons, so there's an original class "Weapon" and then, every weapon inherits from this class, so each weapon class will have the "wpn-" prefix showing that it's a weapon, an because it's a prefix it doesn't begin with uppercase until it begins the weapon's name, that in this case is "LongSword".
 
+**Established class prefixes**
+
+* _j1-_ : the class is a base module of the game engine. _Example_ : j1Render, j1Audio, j1SceneManager,...
+* _sn-_ : the class is a scene. _Example_ : snIntro, snDungeon1, snOutdoor1,...
+
 
 ###2.Methods and Functions###
 
