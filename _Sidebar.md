@@ -11,6 +11,4 @@
 * Tech Document
 * QA Plan
 * Production Plan
-
-
 * [[Quickstart Guide |Quickstart]]
