@@ -51,22 +51,22 @@ _Optional : Additional info: Info that the tester things that is relevant but do
 
 **BUG TYPES:**
 
-•Crash/Hang
-•Gameplay
-•Functionality
-•Game Controls
-•Collision
-•A.I.
-•Camera
-•Graphics	
-•Text
-•Sound Effects
-•Music
-•Dialogue
-•Network
-•Frame Rate
-•Consumer Ratings
-•Peripherals
+* Crash/Hang
+* Gameplay
+* Functionality
+* Game Controls
+* Collision
+* A.I.
+* Camera
+* Graphics	
+* Text
+* Sound Effects
+* Music
+* Dialogue
+* Network
+* Frame Rate
+* Consumer Ratings
+* Peripherals
 
 **ISSUES STATUS:** 
 
