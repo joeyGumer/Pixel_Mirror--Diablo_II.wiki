@@ -84,3 +84,5 @@ _Optional : Additional info: Info that the tester things that is relevant but do
 **Repro case Sample:**
 
 ![ReproCase Sample](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/QA%20plan/ReproExample.png)
+
+[[Return to the home page|Home]]
