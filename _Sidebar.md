@@ -9,6 +9,6 @@
 * Audio Bible
 * Art Bible
 * [Technology Document](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Technology-Document)
-* QA Plan
+* [QA plan](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/QA-plan)
 * Production Plan
 * [[Quickstart Guide |Quickstart]]
