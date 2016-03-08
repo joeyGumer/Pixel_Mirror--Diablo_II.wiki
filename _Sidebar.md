@@ -2,13 +2,13 @@
 
 **Index**
 
-* Welcome Page
+* [Welcome Page](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki)
 * General Analysis
-* GDD
-* UI
+* [Game Design Document](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Game-Design-Document)
+* [Game User Interface](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Game-User-Interface)
 * Audio Bible
 * Art Bible
-* Tech Document
+* [Technology Document](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Technology-Document)
 * QA Plan
 * Production Plan
 * [[Quickstart Guide |Quickstart]]
