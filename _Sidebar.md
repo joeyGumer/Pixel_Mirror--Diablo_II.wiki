@@ -3,7 +3,7 @@
 **Index**
 
 * [Welcome Page](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki)
-* General Analysis
+* [[General Analysis|General Analysis]]
 * [Game Design Document](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Game-Design-Document)
 * [Game User Interface](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Game-User-Interface)
 * Audio Bible
