@@ -10,18 +10,16 @@
 
 Battle is conducted in real-time, using an isometric oblique top-down viewpoint. Players fight monsters to level their character up and gain better items.
 
-###Melee Combat
-To attack a monster in the Play Area, move your cursor over the monster and left-click. If you have a melee attack set as your Left Action Icon, your character will move toward the monster and attack it.
+**Melee Combat:**
+* To attack a monster in the Play Area, move your cursor over the monster and left-click. If you have a melee attack set as your Left Action Icon, your character will move toward the monster and attack it.
+* You can continuously attack by placing the cursor over the target and holding down the mouse button. Your character is now locked on that target, and will pursue and continue to attack the target until it is dead, even if your cursor does not remain over the target.
 
-You can continuously attack by placing the cursor over the target and holding down the mouse button. Your character is now locked on that target, and will pursue and continue to attack the target until it is dead, even if your cursor does not remain over the target.
+**Ranged Combat:**
+* When using a ranged weapon, you may wish to fire without moving. By pressing and holding down the Shift key, your character will stay in place while firing at your target. This works for all other actions as well, allowing you to stand, fight, or cast spells while remaining in place.
 
-###Ranged Combat
-When using a ranged weapon, you may wish to fire without moving. By pressing and holding down the Shift key, your character will stay in place while firing at your target. This works for all other actions as well, allowing you to stand, fight, or cast spells while remaining in place.
-
-###Using Skills and Spells
-Your character employs a variety of skills and spells that you activate by using the left and right mouse buttons. You can change which skill or spell is associated with either mouse button by left-clicking on the Left or Right Action Icons.
-
-Left-clicking on these icons brings up a menu of all the possible skills and spells for that mouse button. While all active skills are available on the right mouse button, only direct attack skills are available on the left. As your character learns new skills, they appear in these menus.
+**Using Skills and Spells:**
+* Your character employs a variety of skills and spells that you activate by using the left and right mouse buttons. You can change which skill or spell is associated with either mouse button by left-clicking on the Left or Right Action Icons.
+* Left-clicking on these icons brings up a menu of all the possible skills and spells for that mouse button. While all active skills are available on the right mouse button, only direct attack skills are available on the left. As your character learns new skills, they appear in these menus.
 
 ##Item Management##
 
@@ -52,9 +50,8 @@ Skill trees are unique for each class, and your character will be able to specia
 
 Each time your character levels up, you receive 5 attribute points and 1 skill point, which are up to your discretion to distribute. Strength points affect your damage, dexterity points affect your ability to hit and avoid getting hit, Vitality points affect your life, and Energy points affect your mana.
 
-###Skill Synergy Bonuses:
-
-Synergy bonuses will boost the effectiveness of the higher-level skills based upon the number of points you place in lower-level skills. This gives players an incentive to use their skill points earlier in the game, rather than keeping them, and using them only for high-level skills. If a skill has a Synergy, the other skills that will help improve the skill will be listed.
+**Skill Synergy Bonuses:**
+* Synergy bonuses will boost the effectiveness of the higher-level skills based upon the number of points you place in lower-level skills. This gives players an incentive to use their skill points earlier in the game, rather than keeping them, and using them only for high-level skills. If a skill has a Synergy, the other skills that will help improve the skill will be listed.
 
 ##Quests and narrative structure##
 
@@ -110,6 +107,32 @@ Unlike Diablo I, where the monsters all stay dead once killed, if you save-and-e
 * **Print Screen:** Saves the screen to your Diablo II directory as "screenshotX.jpg."
 * **Spacebar:** Cancels all the above screens and overlays to return to gameplay.
 * **N:** Clears all text messages from the screen.
+
+##Vampire##
+
+We create three skill trees each with five skills. One based on melee attacks, another on spells and the last on summoning.
+
+###Martial Blood###
+Intrinsic to the Vampire's arsenal of abilities is her incredible prowess in the mysterious Martial Arts style of the Vlad Tepes. Martial Blood skills come in two forms, Charge-up Skills and Finishing Moves. A Charge-up Skill is an attack that adds a "blood charge" for each successive hit within a short time frame. While each Charge-up attack deals normal damage, the blood charge continue to accumulate until triggered or until the time limit runs out. To trigger the accumulated blood, strike a monster with either a normal attack or one of the Finishing Moves. A Finishing Move doesn't just trigger the release of the accumulated blood charges-it also adds a powerful effect of its own. Furthermore, by building up a succession of different Charge-up Skills, Vampires can generate a potent combination of effects.
+
+**· Stinging strike:**
+
+* Required Level: 1
+* Prerequisites: None
+* Charge-up Skill: Through extensive training in blood vessels, Vampires have developed the ability to perceive pathways where more blood flows in their foes and target these locations for especially devastating attacks.
+
+**· Red Talon:**
+
+* Required Level: 1
+* Prerequisites: None
+* Finishing Move: An assassin Vampire is taught to utilize her entire body as a weapon-using this skill, she lets loose a powerful kick to send her opponents flying.
+This skill uses damage listed on boots.
+The damage inflicted by each Dragon Talon kick is based on the type of boots worn.
+
+###Blood Spells
+
+###Summoning
+
 
 [[Return to the home page|Home]]
 
