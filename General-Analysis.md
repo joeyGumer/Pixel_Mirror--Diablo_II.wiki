@@ -8,8 +8,6 @@ Diablo II is in a group of games which includes Path of Exile, Torchlight, Van H
 Blizzard entertainment has made quite a big fortune selling Diablo II and its DLCs, which includes new maps, missions and characters. This enterprise has accomplished the amount of four million copies sold since the release of the game. We have not found any clue about the total price that they have earned with it, but approximately, given the actual price (11€), the number should be around the 40 million dollars.
 
 
-[[Return to the home page|Home]]
-
 ### Technical profile 
 Hardware baseline and minimum requirements.
 
@@ -19,3 +17,8 @@ Hardware baseline and minimum requirements.
 * **Frames per second:** 25 fps.
 * **Graphic card compatible with DirectX**.
 * **Processor:** Pentium Mhz or equivalent.
+
+
+
+
+[[Return to the home page|Home]]
