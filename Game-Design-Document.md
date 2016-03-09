@@ -112,6 +112,10 @@ Unlike Diablo I, where the monsters all stay dead once killed, if you save-and-e
 
 We create three skill trees each with five skills. One based on melee attacks, another on spells and the last on summoning.
 
+![Martial Blood](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Skill_Tree_Martial_Blood.png)
+![Blood Spells](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Skill_Tree_Blood%20Spells.png)
+![Summoning](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Skill_Tree_Summ.png)
+
 ###Martial Blood###
 Intrinsic to the Vampire's arsenal of abilities is her incredible prowess in the mysterious Martial Arts style of the Vlad Tepes. Martial Blood skills come in two forms, Charge-up Skills and Finishing Moves. A Charge-up Skill is an attack that adds a "blood charge" for each successive hit within a short time frame. While each Charge-up attack deals normal damage, the blood charge continue to accumulate until triggered or until the time limit runs out. To trigger the accumulated blood, strike a monster with either a normal attack or one of the Finishing Moves. A Finishing Move doesn't just trigger the release of the accumulated blood charges-it also adds a powerful effect of its own. Furthermore, by building up a succession of different Charge-up Skills, Vampires can generate a potent combination of effects.
 
@@ -133,6 +137,6 @@ The damage inflicted by each Dragon Talon kick is based on the type of boots wor
 
 ###Summoning
 
+###Concept Art
 
 [[Return to the home page|Home]]
-
