@@ -6,7 +6,110 @@
 * **Powerful characters/Epicness:** we want the player feels he has great power and control from the beginning.
 * **Blood:** blood is the basic pillar for all new character skills and visual aspect, highlighting front of the other champions.
 
+##Real-Time Combat
 
+Battle is conducted in real-time, using an isometric oblique top-down viewpoint. Players fight monsters to level their character up and gain better items.
+
+###Melee Combat
+To attack a monster in the Play Area, move your cursor over the monster and left-click. If you have a melee attack set as your Left Action Icon, your character will move toward the monster and attack it.
+
+You can continuously attack by placing the cursor over the target and holding down the mouse button. Your character is now locked on that target, and will pursue and continue to attack the target until it is dead, even if your cursor does not remain over the target.
+
+###Ranged Combat
+When using a ranged weapon, you may wish to fire without moving. By pressing and holding down the Shift key, your character will stay in place while firing at your target. This works for all other actions as well, allowing you to stand, fight, or cast spells while remaining in place.
+
+###Using Skills and Spells
+Your character employs a variety of skills and spells that you activate by using the left and right mouse buttons. You can change which skill or spell is associated with either mouse button by left-clicking on the Left or Right Action Icons.
+
+Left-clicking on these icons brings up a menu of all the possible skills and spells for that mouse button. While all active skills are available on the right mouse button, only direct attack skills are available on the left. As your character learns new skills, they appear in these menus.
+
+##Item Management##
+
+To pick up items or interact with objects in the world, highlight the item or object with the cursor and left-click. In this way you can open doors, unlock chests, talk to townsfolk, or pick up items on the ground.
+
+When you pick up an item, the item goes into your character’s Inventory. You can open your Inventory at any time. The Inventory screen takes up half of the Play Area. Notice that the game continues in the other half without pausing.
+
+The equipment areas on your character include:
+* **Head:** This is where you equip any helms, caps…
+* **Body:** This is where you equip body armor.
+* **Right Arm:** This is where you equip a weapon.
+* **Left Arm:** This is where you normally equip a shield.
+* **Hands:** The hands may be equipped with gloves.
+* **Waist:** Belts may be equipped here to improve defense and increase the number of potions or scrolls that may be carried.
+* **Feet:** The feet may be equipped with boots.
+* **Neck:** Amulets and necklaces may be equipped to imbue the wearer with special powers.
+* **Fingers:** Rings often contain powerful magic properties.
+
+Backpack - The large area near the bottom of the screen is your character’s backpack. Items of different sizes take up varying amounts of room in your backpack. Careful packing and rearrangement can maximize the amount you can carry, but from time to time you must decide what to carry, what to sell, or even what to simply throw on the ground.
+
+To equip weapons, armor, or other wearable items, simply pick up the item from your inventory and drop it onto the appropriate location on your character.
+
+Another section of your inventory displays how much gold your character is carrying. NPC vendors trade gold for equipment, services, and supplies. The Gold button allows you to select an amount of gold to drop onto the ground, deposit into your Stash, or offer in trade with another player.
+
+##Skill Management
+
+Skill trees are unique for each class, and your character will be able to specialize in different skills, which will determine how you should distribute level-up points. It will not be possible to learn every skill, so each character will be forced to specialize.
+
+Each time your character levels up, you receive 5 attribute points and 1 skill point, which are up to your discretion to distribute. Strength points affect your damage, dexterity points affect your ability to hit and avoid getting hit, Vitality points affect your life, and Energy points affect your mana.
+
+###Skill Synergy Bonuses:
+
+Synergy bonuses will boost the effectiveness of the higher-level skills based upon the number of points you place in lower-level skills. This gives players an incentive to use their skill points earlier in the game, rather than keeping them, and using them only for high-level skills. If a skill has a Synergy, the other skills that will help improve the skill will be listed.
+
+##Quests and narrative structure##
+
+The storyline of Diablo II is played through four acts. Each act follows a predetermined path with preselected quests, although some quests are optional. Each act culminates with the destruction of a boss monster, upon which the player proceeds to the next act.
+
+The quests are a series of missions of which most are integral to proceeding in the single-player game. For example, without the Cube, the Khalim's Heart, Eye and Brain, and Khalim's Flail, the single-player character cannot get beyond Act III. However, in multiplayer, an advanced character can open a Town Portal from a waypoint beyond the blocked part, enabling a less-experienced player to bypass the quest entirely.
+
+Other quests, such as The Forgotten Tower, Lam Esen's Tome or Betrayal of Harrogath are entirely optional and may be skipped altogether without affecting the story's development.
+
+Players are advised to complete all quests, so that the game's story can be developed to the fullest.
+
+Unlike Diablo I, where the monsters all stay dead once killed, if you save-and-exit and return to the game, all of the killed creatures have respawned. Even the boss monsters that you killed for the quest will have respawned as well.
+
+##Controls##
+
+* **A (or C):** Toggles Character Attributes screen on/off.
+* **B (or I):** Toggles Backpack/Inventory screen on/off.
+* **O:** Toggles Hirable Inventory screen on/off.
+* **W:** Toggles between primary and secondary weapon/shield configurations.
+* **P:** Toggles the Party screen on/off.
+* **M:** Toggles the Message log on/off.
+* **Q:** Toggles the Quest log on/off.
+* **H:** Brings up the Help overlay.
+* **T:** Toggles Skill Tree screen on/off.
+* **S:** Toggles mouse button Skill menu overlay on/off.
+* **F1 through F8:** Readies (or sets) the associated Left or Right Mouse Button Skill.
+* **unassigned:** Eight more skill hotkeys that operate like F1 – F8.
+* **Mouse wheel up:** Scrolls up through all hotkeyed (F1-F8) skills in the Right Mouse Button slot.
+* **Mouse wheel down:** Scrolls down through all hotkeyed (F1-F8) skills in the Right Mouse Button slot.
+* **~:** Toggles a belt larger than 1x4 open/closed.
+* **1, 2, 3, and 4:** Uses the item in that belt slot.
+* **Enter:** Opens/closes In-Game Chat overlay.
+* **Ctrl:** Hold down to run.
+* **R:** Toggles auto-run mode on /off.
+* **Shift:** Hold down while clicking the left or right mouse button to use that skill while standing in place.
+* **Alt:** Highlights all items dropped on the ground.
+* **Z:** Toggle all party member portraits on/off.
+* **Tab:** Toggles the Automap on/off.
+* **V:** Toggles the MiniMap location between upper-left and right corners.
+* **Home:** Centers the fullscreen Automap (if NumLock is off). F9 – Centers the Automap on the player.
+* **F10:** Toggles Automap fading on/off.
+* **F11:** Toggles party member display on/off in Automap.
+* **F12:** Toggles player/NPC name display on/off in the Automap.
+* **Numeric Keypad:** Voice communication (turn NumLock on for the following)
+* **0:** Player character says, "Help!"
+* **1:** Player character says, "Follow me."
+* **2:** Player character says, "For you."
+* **3:** Player character says, "Thanks."
+* **4:** Player character says, "Sorry!"
+* **5:** Player character says, "Bye."
+* **6:** Player character says, "Die Move."
+* **7:** Player character says, "Retreat!"
+* **Print Screen:** Saves the screen to your Diablo II directory as "screenshotX.jpg."
+* **Spacebar:** Cancels all the above screens and overlays to return to gameplay.
+* **N:** Clears all text messages from the screen.
 
 [[Return to the home page|Home]]
 
