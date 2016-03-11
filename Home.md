@@ -22,7 +22,10 @@ We are Pixel Mirror, and this our team:
 
    **Guillem Muñoz** - Management
 
-* Sergi Pérez: Design
+* ![Sergi](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Sergi.jpg?raw=true) [![Twitter](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Twitter.png?raw=true)](https://twitter.com/mr_deku) ![Facebook](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Facebook.png?raw=true) 
+
+   **Sergi Pérez** - Design
+
 * Javi Sabariego: Art & Audio
 * Ian Trueba: Team Leader
 
