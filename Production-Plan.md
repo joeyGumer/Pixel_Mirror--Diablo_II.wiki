@@ -74,3 +74,4 @@ The messages for the team are clearly.
 
 # Log average estimation-deviation
 
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/deviation.PNG)
