@@ -138,5 +138,3 @@ The damage inflicted by each Dragon Talon kick is based on the type of boots wor
 ###Summoning
 
 ###Concept Art
-
-[[Return to the home page|Home]]
