@@ -17,7 +17,8 @@ On the image below are the different dates of every delivery.
 
 # Record of each sprint
 
-
+## * 1st Sprint: 23/02/16
+    * fdfd
 
 # Log average estimation-deviation
 
