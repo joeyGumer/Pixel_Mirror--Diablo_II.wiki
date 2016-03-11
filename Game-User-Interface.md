@@ -55,7 +55,7 @@
 
 ### HUD
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/Hudeditado.png)
-* Life. It shows the actual character's amount of life.
+* **Life**. It shows the actual character's amount of life.
 
 * **Main attack**.
      * When pressed, some of the available main attacks that can be assigned are shown over this button.
