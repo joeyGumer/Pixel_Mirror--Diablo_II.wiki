@@ -8,18 +8,18 @@ On the image below are the different dates of every delivery.
 
 ![Calendar](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/calendar_until_11_3_16.PNG)
 
-Risk and contingency list
+# Risk and contingency list
 
 
 
-User stories
+# User stories
 
 
-Record of each sprint
+# Record of each sprint
 
 
 
-Log average estimation-deviation
+# Log average estimation-deviation
 
 
 
