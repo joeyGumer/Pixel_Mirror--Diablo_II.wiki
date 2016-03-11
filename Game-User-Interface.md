@@ -40,7 +40,7 @@
 
 * **Exit Diablo II**. (It brings the player to the **desktop**)
 
-### Game's menu
+### In-game menu
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/game%20menu.png)
 * Options.
      * Sound options.
