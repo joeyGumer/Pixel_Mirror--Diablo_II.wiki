@@ -11,12 +11,12 @@
      * Multiplayer access window.
      * Accept button brings the playerback  to the **main menu**.
 
-* Gateway: server. (The player chooses the server where he wants to play in)
+* **Gateway:** server. (The player chooses the server where he wants to play in)
      * Server selection window with the following options: Europe, Asia, North America y South America.
      * Accept button it brings the player back to the **main menu**.
      * Cancel button brings the player back to the **main menu**.
 
-* Other multiplayer. (It shows some optiones intended for the multiplayer gameplay)
+* **Other multiplayer**. (It shows some optiones intended for the multiplayer gameplay)
      * Open Battle.net.
           * It opens a screen that shows that it can not connect to Battle.net.
           * Accept button brings the player to the **main menu**.
@@ -30,15 +30,15 @@
                * Cancel button brings the player back to **TCP/IP game**.
      * Cancel button brings the player back to the **main menu**.
 
-* Credits. (It allows the player to visualize the game's credits)
+* **Credits**. (It allows the player to visualize the game's credits)
      * The credits are shown over a background.
      * Exit button brings the player back to the **main menu**.
 
-* Cinematics. (It allows the player to watch the cinematics that he has obtained)
+* **Cinematics**. (It allows the player to watch the cinematics that he has obtained)
      * A window that contains the unlocked coinematics is shown. If the player selects one, he is able to watch its content.
      * Cancel button brings the player back to the **main menu**.
 
-* Exit Diablo II. (It brings the player to the **desktop**)
+* **Exit Diablo II**. (It brings the player to the desktop)
 
 ### Game's menu
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/game%20menu.png)
