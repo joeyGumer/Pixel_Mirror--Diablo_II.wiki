@@ -1,4 +1,4 @@
-![Pixel Mirror](https://pbs.twimg.com/profile_images/701461671727001600/J1feUdvK.png)
+![Diablo II: Blood Harvest](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Logo.png?raw=true)
 
 **Index**
 
