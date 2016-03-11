@@ -1,1 +1,1 @@
-Test footer
+[Return to the home page](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki)
