@@ -22,8 +22,3 @@ Hardware baseline and minimum requirements.
 * [Torchlight 2](http://store.steampowered.com/app/200710/)
 * [The Incrdible Adventures of Van Helsing](http://store.steampowered.com/app/215530)
 * [Sacred 3](http://store.steampowered.com/app/247950/)
-
-
-
-
-[[Return to the home page|Home]]
