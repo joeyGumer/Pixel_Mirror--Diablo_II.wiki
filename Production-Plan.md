@@ -58,25 +58,19 @@ On the image below are the different dates of every delivery.
 # Record of each sprint
 
 ## * 1st Sprint: 23/02/16
- * Punts a tractar:
+ * Points:
 
-Cada membre de l’equip durant la semana ha d’anotar totes les tasques possibles, d’aquesta manera les podem organitzar millor.
-Estructurar el GDD, cadascu faci apartats que mes li agradi.
-Cada semana anirem rotant per documentar a la wiki.
-Anotar els punts forts de les altres presentacions per tenir-ho en compte la pròxima vegada.
-Delegar tasques, ja que començem el primer SPRINT.
-Quedar per fer seguiment del SPRINT i acabar-lo el diumenge.
-Quedar clar que cada diumenge s’ha d’organitzar el proper SPRINT i el STAND UP!
-Definir Mecaniques de joc implementades per a cada entrega del projecte
-(que hem fet, explicar, ajudar que no s’ha fet i organitzar)
+Each member of team during the week, note all posible tasks, with this way we can organize better.
+Struct GDD, every team member do parts he like it.
+Every week rotate team meber wiki.
+Say strong points of other presentations projects for be conciencies next time.
+When we do the next sprint?, folow sprint and finish sunday.
+Define the mechanics of the game.
 
-Revisió a millorar després del stand-up:
+ * Postmortem Sprint:
 
-He notat falta d’atenció d’alguns membres
-Ens ha donat temps per explicar-ho tot.
-Ha quedat clar el missatge.
- 
+No tuesdays, plannig for other day.
+The messages for the team are clearly.
 
 # Log average estimation-deviation
-
 
