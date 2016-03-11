@@ -57,31 +57,33 @@
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/Hudeditado.png)
 * Life. It shows the actual character's amount of life.
 
-* Main attack.
+* **Main attack**.
      * When pressed, some of the available main attacks that can be assigned are shown over this button.
 
-* Run button. When pressed the character will always run, the player will not need to press the run button in order to run.
+* **Run button**. When pressed the character will always run, the player will not need to press the run button in order to run.
 
-* Stamina. It represents the amount of time that the character can run. At the cities, this bar will not go down.
+* **Stamina**. It represents the amount of time that the character can run. At the cities, this bar will not go down.
 
-* Mini panel. Panel that shows the options that the player has while playing the game. They are explained below in order of appearance as the image shown above.
-     * Character's stats. The character's stats are: strength, dexterity, life and energy. When the character levels up, a symbol will be shown at the screen that once pressed iti will bring the player to that screen. 
-     * Skill tree. The character's abilities are shown. When the character levels up, a symbol will be shown at the screen that once pressed it will bring the player to that screen and he will be able to select one per level. 
-     * Inventory. The variety of objects that the player has are shown, aside from the caracter's equipment.
-     * Map. It shows the map on the screen.
-     * Message log. It shows the log with the messages written by other players and himself. This is a useful option for the multiplayer mode.
+* **Mini panel**. Panel that shows the options that the player has while playing the game. They are explained below in order of appearance as the image shown above.
+     * **Character's stats**. The character's stats are: strength, dexterity, life and energy. When the character levels up, a symbol will be shown at the screen that once pressed iti will bring the player to that screen. 
+     * **Skill tree**. The character's abilities are shown. When the character levels up, a symbol will be shown at the screen that once pressed it will bring the player to that screen and he will be able to select one per level. 
+     * **Inventory**. The variety of objects that the player has are shown, aside from the caracter's equipment.
+     * **Map**. It shows the map on the screen.
+     * **Message log**. It shows the log with the messages written by other players and himself. This is a useful option for the multiplayer mode.
      * Search log. Here is shown the amount of quests and their information followed by the player. 
      * Game's menu. It opens the **game's menu**.
 
-* Mini panel button. It allows the player to show or hide the mini panel.
+* **Mini panel button**. It allows the player to show or hide the mini panel.
 
-* Potions' spaces. The player has the option to put up to four potions in order to make easier its use.
+* **Potions' spaces**. The player has the option to put up to four potions in order to make easier its use.
 
-* Secondary attack.
+* **Secondary attack**.
      * When pressed, some of the available secondary attacks that can be assigned are shown over this button.
 
-* Mana. It shows the actual character's amount of mana.
+* **Mana**. It shows the actual character's amount of mana.
 
 ## Additional comments
 In addition to all of these components, the Diablo II's user interface also contains windows that display the name and the information of the objects found by the player, aside from the dialogues of the non-playable characters. The mouse has also different aspects that change in order to the action the player is making.
+
+
 [[Return to the home page|Home]]
