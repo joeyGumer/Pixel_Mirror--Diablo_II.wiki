@@ -38,7 +38,7 @@
      * A window that contains the unlocked coinematics is shown. If the player selects one, he is able to watch its content.
      * Cancel button brings the player back to the **main menu**.
 
-* **Exit Diablo II**. (It brings the player to the desktop)
+* **Exit Diablo II**. (It brings the player to the **desktop**)
 
 ### Game's menu
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/game%20menu.png)
