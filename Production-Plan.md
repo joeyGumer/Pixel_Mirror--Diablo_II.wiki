@@ -10,7 +10,7 @@ On the image below are the different dates of every delivery.
 
 # Risk and contingency list
 
-![https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/risk.PNG](The plan)
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/risk.PNG)
 
 # User stories
 
