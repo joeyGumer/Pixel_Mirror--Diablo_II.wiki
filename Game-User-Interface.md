@@ -7,7 +7,7 @@
      * If the player has one or more characters, the **character selection screen** is chosen and it contains the characters created by him, in addition to some options like character selection, new character creation, that brings the player to the **character customization screen**, convert character to expansion and delete character.
      * There is also a cancel button that brings the player back to the **main menu**.
 
-* Battle.net. (It allows the player to play Diablo II via internet)
+* Battle.net. (It allows the player to play Diablo II online)
      * Multiplayer access window.
      * Accept button brings the playerback  to the **main menu**.
 
