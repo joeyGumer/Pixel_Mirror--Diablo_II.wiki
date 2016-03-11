@@ -11,4 +11,3 @@
 * [Technology Document](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Technology-Document)
 * [QA plan](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/QA-plan)
 * [Production Plan](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Production-Plan)
-* [[Quickstart Guide |Quickstart]]
