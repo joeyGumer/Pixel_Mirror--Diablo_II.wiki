@@ -1,4 +1,3 @@
-<h2>QA plan</h2>
 **How stabilization will happen?**
 
 *  Each version of the software will have an internal test. 
