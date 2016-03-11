@@ -15,7 +15,7 @@ Hardware baseline and minimum requirements.
 * **Original resolution:** 640x480 to 800x600.
 * **Frames per second:** 25 fps.
 * **Graphic card compatible with DirectX**.
-* **Processor:** Pentium Mhz or equivalent.
+* **Processor:** Pentium II 233Mhz or equivalent.
 
 ### Similar games
 * [Path of Exile](http://store.steampowered.com/app/238960/)
