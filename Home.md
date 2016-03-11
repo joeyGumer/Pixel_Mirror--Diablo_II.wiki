@@ -6,7 +6,7 @@ Diablo II: Blood Harvest is an expansion of the original Diablo II which include
 
 We are Pixel Mirror, and this our team:
 
-* Pep Atencia: Code ![Twitter](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Twitter.png?raw=true) ![Facebook](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Facebook.png?raw=true)
+* Pep Atencia: Code ![Pep](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Pep.jpg?raw=true) ![Twitter](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Twitter.png?raw=true) ![Facebook](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Facebook.png?raw=true)
 * Alexis Cosano: UI
 * Ausiàs Dalmau: QA
 * Guillem Muñoz: Management
