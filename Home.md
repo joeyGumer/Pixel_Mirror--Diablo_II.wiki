@@ -26,7 +26,10 @@ We are Pixel Mirror, and this our team:
 
    **Sergi Pérez** - Design
 
-* Javi Sabariego: Art & Audio
+* ![Javi](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Javi.jpg?raw=true) [![Twitter](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Twitter.png?raw=true)](https://twitter.com/Javisaba7) ![Facebook](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Facebook.png?raw=true) 
+
+   **Javi Sabariego** - Art & Audio
+
 * Ian Trueba: Team Leader
 
 # Index
