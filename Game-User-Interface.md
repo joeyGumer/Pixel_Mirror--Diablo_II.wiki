@@ -70,8 +70,8 @@
      * **Inventory**. The variety of objects that the player has are shown, aside from the caracter's equipment.
      * **Map**. It shows the map on the screen.
      * **Message log**. It shows the log with the messages written by other players and himself. This is a useful option for the multiplayer mode.
-     * Search log. Here is shown the amount of quests and their information followed by the player. 
-     * Game's menu. It opens the **game's menu**.
+     * **Search log**. Here is shown the amount of quests and their information followed by the player. 
+     * **Game's menu**. It opens the **game's menu**.
 
 * **Mini panel button**. It allows the player to show or hide the mini panel.
 
