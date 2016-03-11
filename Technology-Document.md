@@ -108,4 +108,3 @@ Here will be listed all the changes made on every version
 ##Changelist##
 
 ##Build delivery method##
-[[Return to the home page|Home]]
