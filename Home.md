@@ -14,7 +14,7 @@ We are Pixel Mirror, and this our team:
 
    **Alexis Cosano** - UI
 
-* ![Ausias](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Ausias.png?raw=true) [![Twitter](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Twitter.png?raw=true)](https://twitter.com/auusi9) ![Facebook](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Facebook.png?raw=true) 
+* ![Ausias](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Ausias.jpg?raw=true) [![Twitter](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Twitter.png?raw=true)](https://twitter.com/auusi9) ![Facebook](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Facebook.png?raw=true) 
 
    **Ausiàs Dalmau** - QA
 
