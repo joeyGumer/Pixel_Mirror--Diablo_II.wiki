@@ -14,6 +14,9 @@ On the image below are the different dates of every delivery.
 
 # User stories
 
+* **Module UI**
+ * As the GUI lead I have to make sure that the user interface it's accessible and faithful. 
+
 
 # Record of each sprint
 
@@ -21,6 +24,5 @@ On the image below are the different dates of every delivery.
     * fdfd
 
 # Log average estimation-deviation
-
 
 
