@@ -30,7 +30,7 @@ On the image below are the different dates of every delivery.
  * As the GUI lead I have to make sure that the user interface it's accessible and faithful. 
 * **Base code adaptation to STL**
  * As the GUI lead I have to make sure that the user interface it's accessible and faithful. 
-* **Design Game Pilars **
+* **Design Game Pilars**
  * As the GUI lead I have to make sure that the user interface it's accessible and faithful. 
 * **General analysis**
  * As the GUI lead I have to make sure that the user interface it's accessible and faithful. 
@@ -54,6 +54,7 @@ On the image below are the different dates of every delivery.
  * As the GUI lead I have to make sure that the user interface it's accessible and faithful. 
 * **Mapa Tiled**
  * As the GUI lead I have to make sure that the user interface it's accessible and faithful. 
+
 # Record of each sprint
 
 ## * 1st Sprint: 23/02/16
