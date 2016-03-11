@@ -2,12 +2,12 @@
 ## Structure
 ### Main menu
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/diablo2mainmenu.png)
-* Single Player. (It allows the player to play Diablo II alone)
+* **Single Player**. (It allows the player to play Diablo II alone)
      * If the player does not have any character to play with, the **character customization screen** is shown that allows him               to choose one of the classes that the game has available. Once he has chosen one, he decides the name, if the character   will be affected by the expansion that is installed or if it is a hardcore character, once it dies, it will be deleted.
      * If the player has one or more characters, the **character selection screen** is chosen and it contains the characters created by him, in addition to some options like character selection, new character creation, that brings the player to the **character customization screen**, convert character to expansion and delete character.
      * There is also a cancel button that brings the player back to the **main menu**.
 
-* Battle.net. (It allows the player to play Diablo II online)
+* **Battle.net**. (It allows the player to play Diablo II online)
      * Multiplayer access window.
      * Accept button brings the playerback  to the **main menu**.
 
