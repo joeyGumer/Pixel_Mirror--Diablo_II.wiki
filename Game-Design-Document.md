@@ -132,6 +132,7 @@ Intrinsic to the Vampire's arsenal of abilities is her incredible prowess in the
 * Finishing Move: An assassin Vampire is taught to utilize her entire body as a weapon-using this skill, she lets loose a powerful kick to send her opponents flying.
 This skill uses damage listed on boots.
 The damage inflicted by each Dragon Talon kick is based on the type of boots worn.
+
 [in progress]
 
 ###Blood Spells
