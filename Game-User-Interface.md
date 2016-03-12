@@ -65,7 +65,7 @@
 * **Stamina**. It represents the amount of time that the character can run. At the cities, this bar will not go down.
 
 * **Mini panel**. Panel that shows the options that the player has while playing the game. They are explained below in order of appearance as the image shown above.
-     * **Character's stats**. The character's stats are: strength, dexterity, life and energy. When the character levels up, a symbol will be shown at the screen that once pressed iti will bring the player to that screen. 
+     * **Character's stats**. The character's stats are: strength, dexterity, life and energy. When the character levels up, a symbol will be shown at the screen that once pressed it will bring the player to that screen. 
      * **Skill tree**. The character's abilities are shown. When the character levels up, a symbol will be shown at the screen that once pressed it will bring the player to that screen and he will be able to select one per level. 
      * **Inventory**. The variety of objects that the player has are shown, aside from the caracter's equipment.
      * **Map**. It shows the map on the screen.
