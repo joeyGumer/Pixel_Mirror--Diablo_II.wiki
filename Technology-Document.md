@@ -79,10 +79,10 @@ There are these kinds of comentaries:
 PC that satisfies the next minimum requirements or better:
 
 * *OS:* Windows XP
-* *CPU:* 2.6 GHz Pentium® IV
-* *GPU:* 128 MB PCIe NVIDIA® GeForce® 6600 GT
-* *Memory:* 1 GB of RAM
-* *Storage:* 12 GB of avaliable space
+* *CPU:* 1.3 GHz Pentium® IV
+* *GPU:* 128 MB PCIe NVIDIA GeForce FX 5500
+* *Memory:* 256 MB of RAM
+* *Storage:* 1 GB of avaliable space
 
 ##Performance budgets##
 
