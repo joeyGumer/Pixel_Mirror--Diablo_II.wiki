@@ -76,7 +76,17 @@ There are these kinds of comentaries:
 
 ##Target Hardware##
 
+PC that satisfies the next minimum requirements or better:
+
+* *OS:* Windows XP
+* *CPU:* 2.6 GHz Pentium® IV
+* *GPU:* 128 MB PCIe NVIDIA® GeForce® 6600 GT
+* *Memory:* 1 GB of RAM
+* *Storage:* 12 GB of avaliable space
+
 ##Performance budgets##
+
+(_Now in development_)
 
 ##Branching policy##
 
@@ -92,9 +102,13 @@ We will do use of the branching system, but under certain conditions:
 
 ##Version list##
 
-Here will be listed all the changes made on every version
+Releases of each version of the game
+
+
+(_Now in development_)
 
 ###Version 0.1###
+*Changelist*
 ###Version 0.2###
 ###Version 0.3###
 ###Version 0.4###
@@ -104,7 +118,5 @@ Here will be listed all the changes made on every version
 ###Version 0.8###
 ###Version 0.9###
 ###Version 1.0###
-
-##Changelist##
-
 ##Build delivery method##
+(_Now in development_)
