@@ -37,7 +37,9 @@ We are Pixel Mirror, and this our team:
 # Index
 * General Analysis
 * Game Design Document
+* Game User Interface
 * Art Bible
 * Audio Bible
 * Technology Document
+* QA Plan
 * Produtcion Plan
