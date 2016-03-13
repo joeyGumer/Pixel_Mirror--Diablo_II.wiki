@@ -35,3 +35,9 @@ We are Pixel Mirror, and this our team:
    **Ian Trueba** - Team Leader
 
 # Index
+* General Analysis
+* Game Design Document
+* Art Bible
+* Audio Bible
+* Technology Document
+* Produtcion Plan
