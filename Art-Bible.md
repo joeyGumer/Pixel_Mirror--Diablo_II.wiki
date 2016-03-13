@@ -2,7 +2,7 @@
 
 This document describes the visual look for the game Diablo II Blood Harvest. It explains the game’s overall art style as well as providing descriptions, concept art and screenshots for all the elements related to art.
 
-## GAME STYLE & AMBIENT
+## Game Style & Ambient
 Diablo II: Blood Harvest exists in a real-fiction world made from a combination of mock and dark. The game puts you in the role of a vampire, so it must create a sense of darkness, all wrapped in a main element: the blood.
 
 The game takes place in a cool and dark environment. This game contains different types of maps or scenarios: mazes, external maps, caves, crypts, temples...
@@ -15,7 +15,7 @@ Talking about the technology level, the game Diablo II Blood Harvest is located 
 
 The environment is based in basic elements of each scenario. For example; in an outdoor map, we can find stones, walls, trees, etc., which would be typical real elements of these environments.
 
-## CHARACTER ART
+## Character Art
 The characters in Diablo II Blood Harvest are created in Pixel Art style. The expressions of their faces are emphasized by music, sounds or animations.
 
 **Concept art:**
@@ -34,10 +34,10 @@ The characters in Diablo II Blood Harvest are created in Pixel Art style. The ex
 
 ![Concept3](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Vampire_Concept_B_W_Assassin_Wings.png?raw=true)
 
-## ART CONTENT
+## Art Content
 In progress.
 
-## CAMERA
+## Camera
 The game Diablo II Blood Harvest, as we have said, will have a 2d-isometric vision. The camera, located from above, always focus the character. No matter where the character goes, he will always remain in the center of the screen. 
 
 ![Camera1](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/Camera.jpg?raw=true)
@@ -46,7 +46,7 @@ When a menu is opened the player will be located in the center of the visible ar
 
 ![Camera2](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/Camera2.jpg?raw=true)
 
-## COLOR PALETTE
+## Color Palette
 The colors of Diablo II Blood Harvest are related between them because they express dark and sinister feeling. Now, we have a real map of the game, to extract the colors directly from the game and form a real color palette.
 
 ![Palette1](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/ColorPalette.png?raw=true)
@@ -62,7 +62,7 @@ We can view that all the colors are muted, aren’t “alive”. Even the red co
 ![Palette3](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/ColorPalette3.png?raw=true)
 Not only we will use this palette. This is only an example widespread palette in the game but we probably will have more colors in different scenarios, such as in the crypts or caves.
 
-## TECHNICAL GUIDELINES
+## Technical Guidelines
 This is a basic list of the software that will be used in terms of art.
 
 * **[Adobe Photoshop CS6](http://www.adobe.com/es/products/photoshop.html)**
