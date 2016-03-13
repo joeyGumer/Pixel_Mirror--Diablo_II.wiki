@@ -57,7 +57,7 @@ We can view that all the colors are muted, aren’t “alive”. Even the red co
 Not only we will use this palette. This is only an example widespread palette in the game but we probably will have more colors in different scenarios, such as in the crypts or caves.
 
 ## TECHNICAL GUIDELINES
-This is a basic guide about the software that we are going to use (related with art). 
+This is a basic list of the software that will be used in terms of art.
 
 * **[Adobe Photoshop CS6](http://www.adobe.com/es/products/photoshop.html)**
 * **[Tiled](http://www.mapeditor.org/)**
