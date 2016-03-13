@@ -6,8 +6,8 @@
 * [[General Analysis|General Analysis]]
 * [Game Design Document](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Game-Design-Document)
 * [Game User Interface](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Game-User-Interface)
-* Audio Bible
-* Art Bible
+* [Audio Bible](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Audio-Bible)
+* [Art Bible](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Art-Bible)
 * [Technology Document](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Technology-Document)
 * [QA plan](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/QA-plan)
 * [Production Plan](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Production-Plan)
