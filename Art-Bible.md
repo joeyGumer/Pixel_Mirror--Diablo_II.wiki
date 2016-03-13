@@ -33,27 +33,26 @@ In progress.
 ## CAMERA
 The game Diablo II Blood Harvest, as we have said, will have a 2d-isometric vision. The camera, located from above, always focus the character. No matter where the character goes, he will always remain in the center of the screen. 
 
-// CAMERA1
+![Camera1](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/Camera.jpg?raw=true)
 
 When a menu is open the player will be located in the center of the visible area of the game.
 
-// CAMERA2
+![Camera2](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/Camera2.jpg?raw=true)
 
 ## COLOR PALETTE
 The colors of Diablo II Blood Harvest are related between them because they express dark and sinister feeling. Now, we have a real map of the game, to extract the colors directly from the game and form a real color palette.
 
-// PALETTE1
+![Palette1](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/ColorPalette.png?raw=true)
 
 We can extract this color palette:
 
-//PALETTE2
+![Palette2](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/ColorPalette2.png?raw=true)
 
 The last color is the blood’s color. It will be included (because of the new vampire class) in some sprites and animations.
 
 We can view that all the colors are muted, aren’t “alive”. Even the red color is not intense. With this palette the aim is to transmit specific sensations to introduce the player into the story.
 
-//PALETTE3
-
+![Palette3](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/ColorPalette3.png?raw=true)
 Not only we will use this palette. This is only an example widespread palette in the game but we probably will have more colors in different scenarios, such as in the crypts or caves.
 
 ## TECHNICAL GUIDELINES
