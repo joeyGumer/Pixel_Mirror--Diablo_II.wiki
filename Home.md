@@ -38,8 +38,8 @@ We are Pixel Mirror, and this our team:
 * General Analysis
 * Game Design Document
 * Game User Interface
-* Art Bible
 * Audio Bible
+* Art Bible
 * Technology Document
 * QA Plan
 * Produtcion Plan
