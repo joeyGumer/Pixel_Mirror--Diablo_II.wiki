@@ -1,4 +1,4 @@
-**This is our production plan of the project to management the team.**
+**This is our production plan to manage the team in this project.**
 
 _Every week we will update the content of this section._
 
