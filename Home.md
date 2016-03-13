@@ -18,7 +18,7 @@ We are Pixel Mirror, and this our team:
 
    **Ausiàs Dalmau** - QA
 
-* ![Guillem](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Guillem.jpg?raw=true) [![Twitter](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Twitter.png?raw=true)](https://twitter.com/guiguimup) ![Facebook](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Facebook.png?raw=true) 
+* ![Guillem](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Guillem.jpg?raw=true) [![Twitter](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Twitter.png?raw=true)](https://twitter.com/guiguimup)
 
    **Guillem Muñoz** - Management
 
