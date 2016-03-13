@@ -35,7 +35,7 @@ The game Diablo II Blood Harvest, as we have said, will have a 2d-isometric visi
 
 ![Camera1](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/Camera.jpg?raw=true)
 
-When a menu is open the player will be located in the center of the visible area of the game.
+When a menu is opened the player will be located in the center of the visible area of the game.
 
 ![Camera2](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/Camera2.jpg?raw=true)
 
