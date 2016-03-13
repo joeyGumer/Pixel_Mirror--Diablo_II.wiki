@@ -19,13 +19,20 @@ The environment is based in basic elements of each scenario. For example; in an 
 The characters in Diablo II Blood Harvest are created in Pixel Art style. The expressions of their faces are emphasized by music, sounds or animations.
 
 **Concept art:**
-// ----- PHOTO 1
+
+![Concept](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Vampire_Sketch_80_new.png?raw=true)
 
 **Character Palette:**
-// ----- PHOTO 2
+
+![Palette](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Art%20Bible/Palette.png)
 
 **Character classes concept:**
-// --- CLASSES PICTURE
+
+![Concept1](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Vampire_Concept_B_W_Warrior_Wings.png?raw=true)
+
+![Concept2](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Vampire_Concept_B_W_Sorceress_Wings.png?raw=true)
+
+![Concept3](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Vampire_Concept_B_W_Assassin_Wings.png?raw=true)
 
 ## ART CONTENT
 In progress.
