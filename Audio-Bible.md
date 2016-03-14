@@ -12,7 +12,7 @@ Some tracks were created using Diablo I tracks. Other scores are combinations of
 The composer was impressed by two of the Spectrasonics music libraries, Symphony of Voices and Heart of Asia. He used samples from Heart of Asia in the Harem piece from Act II. The "Crypt" track uses a sample from Symphony of Voices; the choral phrase Miserere. Voice samples from Heart of Asia, Heart of Africa, and Symphony of Voices by Spectrasonics (music software company).
 
 This list shows the themes that will be used and where they will play:
-* Diablo II Theme - Starting the game
+* **Diablo II Theme** - Starting the game
 * **Caves** - Being in a cave
 * **Crypt** - Being in a crypt
 * **Desert** - Being in a desert
