@@ -13,26 +13,26 @@ The composer was impressed by two of the Spectrasonics music libraries, Symphony
 
 This list shows the themes that will be used and where they will play:
 * **[Diablo II Theme](https://drive.google.com/folderview?id=0B7q1JVrMB57ORk5ma3h2RjBHcTA&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Starting the game
-* **Caves** - Being in a cave
-* **Crypt** - Being in a crypt
-* **Desert** - Being in a desert
-* **Monastery** - Being in a monastery
-* **Sanctuary** - Being in a sanctuary
-* **Options** - Consulting the Options Menu
-* **Towns** - Being in a town
+* **[Caves](https://drive.google.com/folderview?id=0B7q1JVrMB57ORk5ma3h2RjBHcTA&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Being in a cave
+* **[Crypt](https://drive.google.com/folderview?id=0B7q1JVrMB57ORk5ma3h2RjBHcTA&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Being in a crypt
+* **[Desert](https://drive.google.com/folderview?id=0B7q1JVrMB57ORk5ma3h2RjBHcTA&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Being in a desert
+* **[Monastery](https://drive.google.com/folderview?id=0B7q1JVrMB57ORk5ma3h2RjBHcTA&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Being in a monastery
+* **[Sanctuary](https://drive.google.com/folderview?id=0B7q1JVrMB57ORk5ma3h2RjBHcTA&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Being in a sanctuary
+* **[Options](https://drive.google.com/folderview?id=0B7q1JVrMB57ORk5ma3h2RjBHcTA&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Consulting the Options Menu
+* **[Towns](https://drive.google.com/folderview?id=0B7q1JVrMB57ORk5ma3h2RjBHcTA&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Being in a town
 
 ## Sound Effects
 We reserve the option to create new sound effects for our new character (vampire), possibly with easy and basic audio software like Audacity.
 
 This is a list of the sound effects that will be used and when they will play:
-* **Selection sound** - Selecting and changing options
-* **Speech** - Someone talking
-* **Items sounds** - Interacting with items
-* **Combat sounds** - Explosions, impacts, weapons...
-* **Monster sounds** - Presence of monster
-* **Object sounds** - Sounds of portals, baskets, fire, bed...
-* **Quest sounds** - Quest
-* **Skill sounds** - Skills
+* **[Selection sound](https://drive.google.com/folderview?id=0B7q1JVrMB57OeVNPendPZkVuVXM&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Selecting and changing options
+* **[Speech](https://drive.google.com/folderview?id=0B7q1JVrMB57OWVczbUd3YUdiLU0&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Someone talking
+* **[Items sounds](https://drive.google.com/folderview?id=0B7q1JVrMB57OZkhUdUo3blpRQTg&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Interacting with items
+* **[Combat sounds](https://drive.google.com/folderview?id=0B7q1JVrMB57OQTFaYk5YbkxnRW8&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Explosions, impacts, weapons...
+* **[Monster sounds](https://drive.google.com/folderview?id=0B7q1JVrMB57OdlZNWTM1ZkE1d28&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Presence of monster
+* **[Object sounds](https://drive.google.com/folderview?id=0B7q1JVrMB57OYi1tZGpYM0dzUDg&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Sounds of portals, baskets, fire, bed...
+* **[Quest sounds](https://drive.google.com/folderview?id=0B7q1JVrMB57OdTItZWhwWmNmUlE&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Quest
+* **[Skill sounds](https://drive.google.com/folderview?id=0B7q1JVrMB57Oc0RtdG0xVW9oUms&usp=sharing&tid=0B7q1JVrMB57ONVNiTEpQcVV4cEU)** - Skills
 
 ## Technical Guidelines
 The only audio software that will be used is:
