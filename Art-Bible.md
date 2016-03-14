@@ -35,7 +35,9 @@ The characters in Diablo II Blood Harvest are created in Pixel Art style. The ex
 ![Concept3](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Vampire_Concept_B_W_Assassin_Wings.png?raw=true)
 
 ## Art Content
-In progress.
+Here we can view all the elements that we could introduce in Diablo II Blood Harvest.
+
+* [Enemies](https://drive.google.com/folderview?id=0B7q1JVrMB57OMHZwaHdSYTliYUk&usp=sharing&tid=0B7q1JVrMB57OR2JwakIwX1cxR3M)
 
 ## Camera
 The game Diablo II Blood Harvest, as we have said, will have a 2d-isometric vision. The camera, located from above, always focus the character. No matter where the character goes, he will always remain in the center of the screen. 
