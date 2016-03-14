@@ -60,17 +60,17 @@ On the image below are the different dates of every delivery.
 ## * 1st Sprint: 23/02/16
  * Points:
 
-Each member of team during the week, note all posible tasks, with this way we can organize better.
-Struct GDD, every team member do parts he like it.
-Every week rotate team meber wiki.
-Say strong points of other presentations projects for be conciencies next time.
-When we do the next sprint?, folow sprint and finish sunday.
-Define the mechanics of the game.
+** Each member of team during the week, note all posible tasks, with this way we can organize better.
+** Struct GDD, every team member do parts he like it.
+** Every week rotate team meber wiki.
+** Say strong points of other presentations projects for be conciencies next time.
+** When we do the next sprint?, folow sprint and finish sunday.
+** Define the mechanics of the game.
 
  * Postmortem Sprint:
 
-No tuesdays, plannig for other day.
-The messages for the team are clearly.
+No tuesdays, planning must be done in another day.
+The messages for the team are clear.
 
 # Log average estimation-deviation
 
