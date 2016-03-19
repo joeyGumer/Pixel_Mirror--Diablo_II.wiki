@@ -109,22 +109,26 @@ Releases of each version of the game
 
 ###Version 0.1###
 *Changelist*
-Map
-Grass
-Rocks
-Walkability map
-Player
-Click = Move to place
-Camera
-Player-centered
-UI
-Show HUD (Not functional)
+- Map
+ - Grass
+ - Rocks
+ - Walkability map
+- Player
+ - Click = Move to place
+- Camera
+ - Player-centered
+- UI
+ - Show HUD (Not functional)
 Menu
 Simple menu
 Music
 
 
 ###Version 0.2###
+
+- Menu In-game
+- HUD
+- Animations IDLE 4/8 directions
 ###Version 0.3###
 ###Version 0.4###
 ###Version 0.5###
