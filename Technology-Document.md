@@ -109,31 +109,19 @@ Releases of each version of the game
 
 ###Version 0.1###
 *19/03/16*
-- Map
- - Grass
- - Rocks
- - Walkability map
-- Player
- - Click = Move to place
-- Camera
- - Player-centered
-- UI
- - Show HUD (Not functional)
-- Menu
- - Simple menu
-- Music
-
-
+- Create a map with a very simple concept with grass and rocks, even though a walkability tiles.
+- A player with his sprite and movment with point and click.
+- A camera that follow the player with mouse button.
+- A simple User Interface Intro.
+- Music on main menu and in-game.
 ###Version 0.2###
 *26/03/16*
-- Menu In-game
-- HUD
-- Animations IDLE + run (8 directions)
-- Camera culling
-- Pathfinding motion
-- Map concept
--
--
+- A in-game Menu with corresponding atlas and the HUD, but no functional.
+- Character animation with his IDLE
+- Camera culling with character. 
+- Pathfinding motion.
+- Map concept outdoor and prepare dungeon concept map.
+- Logical debug mana and life.
 
 ###Version 0.3###
 ###Version 0.4###
