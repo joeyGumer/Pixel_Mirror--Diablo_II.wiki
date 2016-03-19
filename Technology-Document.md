@@ -108,7 +108,7 @@ Releases of each version of the game
 (_Now in development_)
 
 ###Version 0.1###
-*Changelist*
+*19/03/16*
 - Map
  - Grass
  - Rocks
@@ -119,16 +119,22 @@ Releases of each version of the game
  - Player-centered
 - UI
  - Show HUD (Not functional)
-Menu
-Simple menu
-Music
+- Menu
+ - Simple menu
+- Music
 
 
 ###Version 0.2###
-
+*26/03/16*
 - Menu In-game
 - HUD
-- Animations IDLE 4/8 directions
+- Animations IDLE + run (8 directions)
+- Camera culling
+- Pathfinding motion
+- Map concept
+-
+-
+
 ###Version 0.3###
 ###Version 0.4###
 ###Version 0.5###
