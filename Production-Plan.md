@@ -77,6 +77,22 @@ Define the mechanics of the game.
 Not tuesdays, planning must be done on another day.
 The messages for the team are clear.
 
+## * 2nd Sprint: 14/03/16
+ * Points:
+We prepare version 0.1 and delegate task with team members.
+
+ * Postmortem Sprint:
+
+Lack the character paint on the scene and Map, there are already but not implement on code.
+
+## * 3rd Sprint: 19/03/16
+ * Points:
+
+We prepare version 0.2 and delegate task with team members.
+
+ * Postmortem Sprint:
+
+
 # Log average estimation-deviation
 
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/deviation.PNG)
