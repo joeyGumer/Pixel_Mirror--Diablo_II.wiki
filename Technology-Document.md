@@ -109,7 +109,7 @@ Releases of each version of the game
 
 ###Version 0.1###
 *19/03/16*
-- Created a map with a very simple concept with grass and rocks, including walkability tiles.
+- A map with a very simple concept with grass and rocks, including walkability tiles.
 - A player shown as a debug tile and movement with WASD (only 4 directions).
 - A camera that follows the player.
 - A simple User Interface Intro.
@@ -119,7 +119,7 @@ Releases of each version of the game
 *26/03/16*
 
 - An in-game Menu and the HUD, but not 100% functional.
-- Character with his functional IDLE animation facing the 8 directions.
+- Character with his functional idle animation facing the 8 directions.
 - Camera culling implemented. 
 - Pathfinding movement.
 - Outdoor and dungeon maps concept.
