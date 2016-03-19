@@ -114,8 +114,10 @@ Releases of each version of the game
 - A camera that follow the player with mouse button.
 - A simple User Interface Intro.
 - Music on main menu and in-game.
+
 ###Version 0.2###
 *26/03/16*
+
 - A in-game Menu with corresponding atlas and the HUD, but no functional.
 - Character animation with his IDLE
 - Camera culling with character. 
