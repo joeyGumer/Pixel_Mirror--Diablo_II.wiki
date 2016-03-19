@@ -109,6 +109,21 @@ Releases of each version of the game
 
 ###Version 0.1###
 *Changelist*
+Map
+Grass
+Rocks
+Walkability map
+Player
+Click = Move to place
+Camera
+Player-centered
+UI
+Show HUD (Not functional)
+Menu
+Simple menu
+Music
+
+
 ###Version 0.2###
 ###Version 0.3###
 ###Version 0.4###
