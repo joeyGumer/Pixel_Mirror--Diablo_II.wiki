@@ -84,6 +84,8 @@ PC that satisfies the next minimum requirements or better:
 * *Memory:* 256 MB of RAM
 * *Storage:* 1 GB of avaliable space
 
+(these are the requirements of the orignal Diablo II, but, as we are going to do a lot lesser version of it, these requirements will go down, then, this data will be updated)
+
 ##Performance budgets##
 
 (_Now in development_)
