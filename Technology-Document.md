@@ -98,7 +98,7 @@ We will do use of the branching system, but under certain conditions:
 
 * We will use the branches for other purposes relative to this repository, for example, a branch for the wiki images (because these can only be used at the wiki if they are uploaded on internet), or for the repository page. Any other purpose that is apart from programming can have a branch, because there won't be need to merge anything, is just to have some thing that doesn't form part of the code at the repository.
 
-
+* Another use of the branches is for prototyping purposes. To program a specific kind of system that could mess up the code because is the first time you do something like it. So, we create a new branch to work on an enviorment without any peril of messing all up, and so, changing the base code so it can be easier to prototype whatever you want to do. For example, prototyping the pathfinder may be easier with an orthogonal map, so I create a branch of the project, I change some thing to have the enviorment that eases most my work, and when done, I adapt that code the the original one. Warning, these kind of branches won't be merged, they are just for prototipyng and experimenting without danger, so these won't be merged, they will be adapted *manually*.
 
 ##Version list##
 
@@ -109,21 +109,22 @@ Releases of each version of the game
 
 ###Version 0.1###
 *19/03/16*
-- A map with a very simple concept with grass and rocks, including walkability tiles.
-- A player shown as a debug tile and movement with WASD (only 4 directions).
-- A camera that follows the player.
-- A simple User Interface Intro.
-- Music on main menu and in-game.
+
+* A map with a very simple concept with grass and rocks, including walkability tiles.
+* A player shown as a debug tile and movement with WASD (only 4 directions).
+* A camera that follows the player.
+* A simple User Interface Intro.
+* Music on main menu and in-game.
 
 ###Version 0.2###
 *26/03/16*
 
-- An in-game Menu and the HUD, but not 100% functional.
-- Character with his functional idle animation facing the 8 directions.
-- Camera culling implemented. 
-- Pathfinding movement.
-- Outdoor and dungeon maps concept.
-- Resource and life on debug mode.
+* An in-game Menu and the HUD, but not 100% functional.
+* Character with his functional idle animation facing the 8 directions.
+* Camera culling implemented. 
+* Pathfinding movement.
+* Outdoor and dungeon maps concept.
+* Resource and life on debug mode.
 
 ###Version 0.3###
 ###Version 0.4###
@@ -134,4 +135,6 @@ Releases of each version of the game
 ###Version 0.9###
 ###Version 1.0###
 ##Build delivery method##
-(_Now in development_)
+
+* The build delivery method is done manually by the Code responsible when the group decides if we are ready to build 
+the project, so anyone touches the code until it's done.
