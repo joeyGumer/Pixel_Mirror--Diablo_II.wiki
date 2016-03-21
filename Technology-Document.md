@@ -131,6 +131,25 @@ Releases of each version of the game
 ###Version 0.3###
 ###Version 0.4###
 ###Version 0.5###
+*10/04/16*
+
+* Finished outdoor and dungeon with decorative sprites such as trees and fences
+
+* Character moving and attacking by implementing a state machine
+* Character stats working (life and mana totally functional)
+
+* Simple NPCs
+* 2 Enemies
+* Pickable gold
+
+* Basic UI (HP & Mana)
+* Skill Menu (Inside HUD)
+* Simple Intro Menu
+* Cursor
+
+* Pathfinding implemented for character and enemies
+* OST and FX audios
+
 ###Version 0.6###
 ###Version 0.7###
 ###Version 0.8###
