@@ -119,32 +119,37 @@ Releases of each version of the game
 * Music on main menu and in-game.
 
 ###Version 0.2###
-*26/03/16*
+*24/03/16*
 
 * An in-game Menu and the HUD, but not 100% functional.
 * Character with his functional idle animation facing the 8 directions.
 * Camera culling implemented. 
-* Pathfinding movement.
 * Outdoor and dungeon maps concept.
 * Resource and life on debug mode.
 
 ###Version 0.3###
+*27/03/16*
+
+* Pathfinding movement for character.
+* Character moving with functional walking/running animation.
+* Entity manager implemented with one enemy (not totally functional though)
+* Cursor
+* Maps finished and transitions between them
+
 ###Version 0.4###
+* 1/03/16
+
+* Character stats working (life, mana, attack stat & defense stat totally functional)
+* Enemy pathfinding
+* Pickable gold
+* Skill Menu (Inside HUD)
+
 ###Version 0.5###
 *10/04/16*
 
-* Finished outdoor and dungeon with decorative sprites such as trees and fences
-* Character moving and attacking by implementing a state machine
-* Character stats working (life and mana totally functional)
-* Simple NPCs
-* 2 Enemies
-* Pickable gold
-* Basic UI (HP & Mana)
-* Skill Menu (Inside HUD)
-* Simple Intro Menu
-* Cursor
-* Pathfinding implemented for character and enemies
-* OST and FX audios
+* Character attack implemented.
+* Simple NPCs (VERY OPTIONAL)
+* New enemy
 
 ###Version 0.6###
 ###Version 0.7###
