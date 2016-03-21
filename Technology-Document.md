@@ -134,19 +134,15 @@ Releases of each version of the game
 *10/04/16*
 
 * Finished outdoor and dungeon with decorative sprites such as trees and fences
-
 * Character moving and attacking by implementing a state machine
 * Character stats working (life and mana totally functional)
-
 * Simple NPCs
 * 2 Enemies
 * Pickable gold
-
 * Basic UI (HP & Mana)
 * Skill Menu (Inside HUD)
 * Simple Intro Menu
 * Cursor
-
 * Pathfinding implemented for character and enemies
 * OST and FX audios
 
