@@ -148,6 +148,7 @@ Releases of each version of the game
 *10/04/16*
 
 * Character attack implemented.
+* Character attack and damage animation.
 * Simple NPCs (VERY OPTIONAL)
 * New enemy
 
