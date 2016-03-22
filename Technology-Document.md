@@ -137,7 +137,7 @@ Releases of each version of the game
 * Maps finished and transitions between them
 
 ###Version 0.4###
-*1/03/16*
+*1/04/16*
 
 * Character stats working (life, mana, attack stat & defense stat totally functional)
 * Enemy pathfinding
