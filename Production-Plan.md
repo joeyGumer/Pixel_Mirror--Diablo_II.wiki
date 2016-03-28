@@ -93,6 +93,18 @@ We prepare version 0.2 and delegate task with team members.
 
  * Postmortem Sprint:
 
+Vam dir d'acabar la versió 0.2 el dia 24 i la versió 0.3 el dia 27. Degut a les vacances, no hem pogut dedicarli el temps que ens hem proposat. Per el proper 
+
+## * 4th Sprint: 28/03/16
+ * Points:
+
+Hem acabat la versió 0.2
+ estem organitzant les entregues 0.3,0.4 i 0.5. organitzant les dates, 
+ estem preparant les tasques a fer cadascu per la versio 0.3.
+
+
+ * Postmortem Sprint:
+
 
 # Log average estimation-deviation
 
