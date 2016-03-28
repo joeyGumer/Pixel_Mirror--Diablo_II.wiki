@@ -42,4 +42,4 @@ We are Pixel Mirror, and this our team:
 * [Art Bible](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Art-Bible)
 * [Technology Document](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Technology-Document)
 * [QA Plan](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/QA-Plan)
-* [Production Plan](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Produtcion-Plan)
+* [Production Plan](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/Production-Plan)
