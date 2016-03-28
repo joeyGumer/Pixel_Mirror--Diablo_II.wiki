@@ -121,7 +121,7 @@ Releases of each version of the game
 ###Version 0.2###
 *28/03/16*
 
-* An in-game Menu and the HUD, but not 100% functional.
+* In-game Menu and HUD, but not 100% functional.
 * Camera culling implemented. 
 * Resource and life on debug mode.
 * Lineal movement for character
