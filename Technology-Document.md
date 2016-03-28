@@ -141,8 +141,8 @@ Releases of each version of the game
 
 * Character stats working (life, mana, attack stat & defense stat totally functional)
 * Enemy pathfinding
-* Pickable gold
 * Skill Menu (Inside HUD)
+* Layered painting
 * Maps finished and transitions between them
 
 ###Version 0.5###
@@ -152,6 +152,7 @@ Releases of each version of the game
 * Character attack and damage animation.
 * Simple NPCs (VERY OPTIONAL)
 * New enemy
+* Pickable gold (VERY OPTIONAL)
 
 ###Version 0.6###
 ###Version 0.7###
