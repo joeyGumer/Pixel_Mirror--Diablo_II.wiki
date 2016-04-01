@@ -143,7 +143,7 @@ Releases of each version of the game
 * Enemy pathfinding
 * Skill Menu (Inside HUD)
 * Layered painting
-* Maps finished and transitions between them
+* Maps finished and transitions between them (portals)
 
 ###Version 0.5###
 *13/04/16*
