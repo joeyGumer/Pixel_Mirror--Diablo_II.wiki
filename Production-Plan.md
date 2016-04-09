@@ -12,6 +12,7 @@ The image below shows the different dates of every delivery.
 
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--
 Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/risk2.PNG)
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/198959cc60c6c53db5b4f0e9d69f99ca40838546/Diablo2/Wiki_Images/Production%20Plan/risk2.PNG)
 
 # User stories
 
