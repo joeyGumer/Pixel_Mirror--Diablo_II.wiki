@@ -6,8 +6,8 @@ _Every week we will update the content of this section._
 
 The image below shows the different dates of every delivery. 
 
-![Calendar](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/calendar_until_11_3_16.PNG)
-![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/week9.PNG)
+![Calendar](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/week1-6.PNG)
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/week7-9.PNG)
 # Risk and contingency list
 
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/198959cc60c6c53db5b4f0e9d69f99ca40838546/Diablo2/Wiki_Images/Production%20Plan/risk2.PNG)
