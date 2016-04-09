@@ -105,6 +105,27 @@ Hem acabat la versió 0.2
  * Postmortem Sprint:
 
 
+## * 5th Sprint: 07/04/16
+ * Points:
+
+Hem acabat la versió 0.3
+Decidim tasques per la 0.4. El que creiem que no es imprescindible, ho passem a la 0.5
+
+
+ * Postmortem Sprint:
+
+
+
+## * 6th Sprint: 09/04/16
+ * Points:
+
+
+
+
+ * Postmortem Sprint:
+
+
+
 # Log average estimation-deviation
 
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/deviation.PNG)
