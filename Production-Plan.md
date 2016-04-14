@@ -79,7 +79,7 @@ The messages for the team are clear.
 
 ## * 2nd Sprint: 14/03/16
  * Points:
-We prepare version 0.1 and delegate task with team members.
+We prepare version 0.1 and distribute tasks with the team members.
 
  * Postmortem Sprint:
 
@@ -88,18 +88,18 @@ Lack the character paint on the scene and Map, there are already but not impleme
 ## * 3rd Sprint: 19/03/16
  * Points:
 
-We prepare version 0.2 and delegate task with team members.
+We prepare version 0.2 and distribute tasks with the team members.
 
  * Postmortem Sprint:
 
-Vam dir d'acabar la versió 0.2 el dia 24 i la versió 0.3 el dia 27. Degut a les vacances, no hem pogut dedicarli el temps que ens hem proposat. Per el proper 
+We said that the 0.2 version would be done on the 24th and the 0.3 version on the 27th. Due to the holidays, we didn't put work as much as we proposed.
 
 ## * 4th Sprint: 28/03/16
  * Points:
 
-Hem acabat la versió 0.2
- estem organitzant les entregues 0.3,0.4 i 0.5. organitzant les dates, 
- estem preparant les tasques a fer cadascu per la versio 0.3.
+We finished the 0.2 version.
+ - We are organizing the dates of the 0.3, 0.4 and 0.5 versions.
+ - We are getting the tasks ready to distribute them for the 0.3 version.
 
 
  * Postmortem Sprint:
@@ -108,8 +108,8 @@ Hem acabat la versió 0.2
 ## * 5th Sprint: 07/04/16
  * Points:
 
-Hem acabat la versió 0.3
-Decidim tasques per la 0.4. El que creiem que no es imprescindible, ho passem a la 0.5
+We finished the 0.3 version.
+ - We talk about the tasks for the 0.4 version, if it's not essential, we pass it forward to the 0.5 version.
 
 
  * Postmortem Sprint:
