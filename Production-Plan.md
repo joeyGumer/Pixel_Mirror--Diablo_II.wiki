@@ -126,6 +126,15 @@ We finished the 0.3 version.
  * Postmortem Sprint:
 
 
+## * 7th Sprint: 16/04/16
+ * Points:
+
+
+
+
+ * Postmortem Sprint:
+
+
 
 # Log average estimation-deviation
 
