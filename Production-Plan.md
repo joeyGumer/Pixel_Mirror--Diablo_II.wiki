@@ -105,6 +105,7 @@ We finished the 0.2 version.
 
  * Postmortem Sprint:
 
+Anem massa lents
 
 ## * 5th Sprint: 07/04/16
  * Points:
@@ -115,38 +116,32 @@ We finished the 0.3 version.
 
  * Postmortem Sprint:
 
-
+Anem massa lents
 
 ## * 6th Sprint: 09/04/16
  * Points:
 
 Acabem la versio 0.4
 
-
  * Postmortem Sprint:
-
 
 ## * 7th Sprint: 16/04/16
  * Points:
 
 Acabem la versió 0.5
 
-
-
  * Postmortem Sprint:
 
+Hem anat molt justos de temps, però hem complert els objectius
 
 ## * 8th Sprint: 20/04/16
  * Points:
 
-Organitzem les versions de la 0.6 a la 1
-
-
+Preparem la versió 0.6 per el dissabte 23 d'Abril. Ens centrem amb el personatge i arreglar Bugs.
 
  * Postmortem Sprint:
 
-
-
+Hem d'aconseguir acabar la 0.6 el dissabte si o si
 
 # Log average estimation-deviation
 
