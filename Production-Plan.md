@@ -120,7 +120,7 @@ We finished the 0.3 version.
 ## * 6th Sprint: 09/04/16
  * Points:
 
-
+Acabem la versio 0.4
 
 
  * Postmortem Sprint:
@@ -129,10 +129,22 @@ We finished the 0.3 version.
 ## * 7th Sprint: 16/04/16
  * Points:
 
+Acabem la versió 0.5
 
 
 
  * Postmortem Sprint:
+
+
+## * 8th Sprint: 20/04/16
+ * Points:
+
+Organitzem les versions de la 0.6 a la 1
+
+
+
+ * Postmortem Sprint:
+
 
 
 
