@@ -143,6 +143,16 @@ Preparem la versió 0.6 per el dissabte 23 d'Abril. Ens centrem amb el personatg
 
 Hem d'aconseguir acabar la 0.6 el dissabte si o si
 
+
+## * 9th Sprint: 26/04/16
+ * Points:
+
+Parlar de totes les versions.
+
+ * Postmortem Sprint:
+
+No hem aconseguit la versio 0.6, mala organització de temps.
+
 # Log average estimation-deviation
 
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/deviation.PNG)
