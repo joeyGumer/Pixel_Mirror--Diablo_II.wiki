@@ -153,6 +153,15 @@ Parlar de totes les versions.
 
 No hem aconseguit la versio 0.6, mala organització de temps.
 
+## * 10th Sprint: 30/04/16
+ * Points:
+
+Objectius de cadascun
+
+ * Postmortem Sprint:
+
+No tenim temps
+
 # Log average estimation-deviation
 
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/deviation.PNG)
