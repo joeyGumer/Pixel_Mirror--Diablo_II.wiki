@@ -121,22 +121,97 @@ Intrinsic to the Vampire's arsenal of abilities is her incredible prowess in the
 
 **· Stinging strike:**
 
-* Required Level: 1
+* Required Pure Blood: 1.500
 * Prerequisites: None
 * Charge-up Skill: Through extensive training in blood vessels, Vampires have developed the ability to perceive pathways where more blood flows in their foes and target these locations for especially devastating attacks.
 
-**· Red Talon:**
+**· Bat Strike:**
 
-* Required Level: 1
+* Required Pure Blood: 2.500
+* Prerequisites: Stinging Strike
+* Charge-Up Skill: A properly trained Vampire can focus her mind to draw upon the ambient energies surrounding her. Using this skill she can drain her adversary life.
+
+**· Red Talon (kick):**
+
+* Required Pure Blood: 1.500
 * Prerequisites: None
 * Finishing Move: An assassin Vampire is taught to utilize her entire body as a weapon-using this skill, she lets loose a powerful kick to send her opponents flying.
-This skill uses damage listed on boots.
-The damage inflicted by each Dragon Talon kick is based on the type of boots worn.
 
-[in progress]
+**· Soul of Ice (kick):**
+
+* Required Pure Blood: 2.500
+* Prerequisites: Red Talon
+* Finishing Move: The Vampire absorbs the essence for every strike that’s why she is able to chill opponents because of blood loss.
+
+**· Transylvania Arts:**
+
+* Required Pure Blood: 2.000
+* Prerequisites: Stinging strike & Red Talon
+* Improvement: This mighty skill allows the Vampire trained in its arts to prepare an attack that gives off powerful ancestral energies.
+
 
 ###Blood Spells
-[in progress]
+
+**· Blood Arrow:**
+
+* Required Pure Blood: 1.500
+* Prerequisites: None
+* Charge-up Skill: The Blood Arrow is among the first spell a young Vampire must learn before traveling out into the known world. Gathering a small amount of blood, the Vampire hurls darts of blood at those who would seek to injure her. [Projectile]
+
+**· Bloodbomb:**
+
+* Required Pure Blood: 2.500
+* Prerequisites: Blood Arrow
+* Charge-up Skill: Once she has learned the basic incantation of this spell, the Sorceress can collect a large amount of blood and contain it within a globe of energy. Discharging it toward her enemy, those energies are released in a devastating explosion upon impact. [Projectile][Area]
+
+**· Vampire breath:**
+
+* Required Pure Blood: 1.500
+* Prerequisites: None
+* Finishing Move: Using this spell, a Vampire can reach into the depths of her being and
+
+**· Red Feast:**
+
+* Required Pure Blood: 2.500
+* Prerequisites: Vampire breath or Blood Arrow
+* Finishing Move: The Vampire is able to suck the blood of more than one enemy to recover large amount of life, standing still during the course. [Area]
+
+**· Clotted blood Skin:**
+
+* Required Pure Blood: 2.000
+* Prerequisites: None
+* Improvement: The Vampire can form a protective skin of coagulated blood to reduce received damage. This spell will spend Blood Charge per second, when charges reach zero or have passed their time effect, the bonus will disappear. [Improvement]
 
 ###Summoning
-[in progress]
+
+**· Raise Wolf:**
+
+* Required Pure Blood: 1.500
+* Prerequisites: None
+* From an early age, Vampires are taught to communicate with wolves. This spell allows you to ask for help from a member of the herd.
+
+**· Blood Golem:**
+
+* Required Pure Blood: 2.500
+* Prerequisites: Raise Wolf or Raise Blood Hawk
+* The Vampire can create forms of life through the blood of the many scattered corpses.
+Summon a Golem of blood.
+
+**· Herd of Bats:**
+
+* Required Pure Blood: 1.500
+* Prerequisites: None
+* Invokes a herd of bats in an area, which attack the enemies inside.
+
+**· Raise Blood Hawk:**
+
+* Required Pure Blood: 1.500
+* Prerequisites: Herd of Bats
+* Invokes a Blood Hawk. Faster than the wolf and with a ranged attack.
+
+**· Batgirl:**
+
+* Required Pure Blood: 2.000
+* Prerequisites: None
+* Allows to transform into a giant bat! You will be consuming “x” Blood Charges per second, when it reaches zero return to your humanoid form.
+
