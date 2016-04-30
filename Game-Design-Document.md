@@ -168,7 +168,7 @@ Intrinsic to the Vampire's arsenal of abilities is her incredible prowess in the
 
 * Required Pure Blood: 1.500
 * Prerequisites: None
-* Finishing Move: Using this spell, a Vampire can reach into the depths of her being and
+* Finishing Move: Using this spell, a Vampire can reach into the depths of her being and issue forth a gout of blood, damaging any opponents standing within its reach. [Cone]
 
 **· Red Feast:**
 
