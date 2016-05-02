@@ -27,6 +27,69 @@ To pick up items or interact with objects in the world, highlight the item or ob
 
 When you pick up an item, the item goes into your character’s Inventory. You can open your Inventory at any time. The Inventory screen takes up half of the Play Area. Notice that the game continues in the other half without pausing.
 
+Backpack - The large area near the bottom of the screen is your character’s backpack. Items of different sizes take up varying amounts of room in your backpack. Careful packing and rearrangement can maximize the amount you can carry, but from time to time you must decide what to carry, what to sell, or even what to simply throw on the ground.
+
+To equip wearable items, simply pick up the item from your inventory and drop it onto the appropriate location on your character.
+
+###Diablo II: Blood Harvest
+
+Only the equipped objects will change the attributes.
+
+####Items will be distributed by their rarity:
+* **Common items:** low attributes.
+* **Rare Items:** regular attributes.
+* **Legendary Items:** high attributes.
+
+####Item type:
+
+**Equipables:**
+* Jewelry.
+* Runes.
+* Gems.
+* Armor Sets.
+
+**Consumables:**
+* HP potion.
+* Blood Charges potion (“mana”).
+* Strength potion (buff attribute during 15-20 seconds).
+* Dexterity potion (buff attribute during 15-20 seconds).
+* Intelligence potion (buff attribute during 15-20 seconds).
+* Vitality potion (buff attribute during 15-20 seconds).
+
+####The equipment areas on your character include:
+* **1 Armor:** This is where you equip any Armor set.
+* **3 Jewelry:** This is where you equip any Jewelry.
+* **3 Runes:** This is where you equip any Rune.
+* **3 Gems:** This is where you equip any Gem.
+
+#### 3 Armor Sets:
+When an armor set is equipped the sprite will change according to the equipped armor.
+* **Common Armor:** -5% received damage.
+* **Rare Armor:** - 15% received damage.
+* **Legendary Armor:** - 25% received damage.
+
+####Jewelry, Runes and Gems will be distributed like this:
+* 3-5 Strength Objects.
+* 3-5 Dexterity Objects.
+* 3-5 Intelligence Objects.
+* 3-5 Vitality Objects.
+* 3-5 Luck Objects.
+* 10 Combined Objects:
+* .-  1 Strength + Dexterity.
+* .-  1 Strength + Intelligence.
+* .-  1 Strength + Vitality.
+* .-  1 Strength + Luck.
+* .-  1 Dexterity + Intelligence.
+* .-  1 Dexterity + Vitality.
+* .-  1 Dexterity + Luck.
+* .-  1 Intelligence + Vitality.
+* .-  1 Intelligence + Luck.
+* .-  1 Vitality + Luck.
+
+Another section of your inventory displays how much Pure Blood your character is carrying. NPC vendors trade Pure Blood for equipment and supplies.
+
+###Diablo II:
+
 The equipment areas on your character include:
 * **Head:** This is where you equip any helms, caps…
 * **Body:** This is where you equip body armor.
@@ -38,13 +101,17 @@ The equipment areas on your character include:
 * **Neck:** Amulets and necklaces may be equipped to imbue the wearer with special powers.
 * **Fingers:** Rings often contain powerful magic properties.
 
-Backpack - The large area near the bottom of the screen is your character’s backpack. Items of different sizes take up varying amounts of room in your backpack. Careful packing and rearrangement can maximize the amount you can carry, but from time to time you must decide what to carry, what to sell, or even what to simply throw on the ground.
-
-To equip weapons, armor, or other wearable items, simply pick up the item from your inventory and drop it onto the appropriate location on your character.
-
 Another section of your inventory displays how much gold your character is carrying. NPC vendors trade gold for equipment, services, and supplies. The Gold button allows you to select an amount of gold to drop onto the ground, deposit into your Stash, or offer in trade with another player.
 
 ##Skill Management
+
+###Diablo II: Blood Harvest
+
+There are three Skill trees and your character will be able to specialize in different skills, which will determine how you should distribute Pure Blood points. It will not be possible to specialize in every skill, so each character will be forced to spend their points on especific skills.
+
+Your character doesn't level up, you just can upgrade your skills using Pure Blood and increasing its power.
+
+###Diablo II:
 
 Skill trees are unique for each class, and your character will be able to specialize in different skills, which will determine how you should distribute level-up points. It will not be possible to learn every skill, so each character will be forced to specialize.
 
@@ -54,6 +121,12 @@ Each time your character levels up, you receive 5 attribute points and 1 skill p
 * Synergy bonuses will boost the effectiveness of the higher-level skills based upon the number of points you place in lower-level skills. This gives players an incentive to use their skill points earlier in the game, rather than keeping them, and using them only for high-level skills. If a skill has a Synergy, the other skills that will help improve the skill will be listed.
 
 ##Quests and narrative structure##
+
+###Diablo II: Blood Harvest
+
+The storyline of Diablo II Blood Harvest is played through permanent death and randomization. Permanent death meaning that once the player dies, nothing comes back. It’s like the game restarts completely. Randomization means that any time a player turns on the game, it’s a completely new experience with each level being different than the last play through.
+
+###Diablo II:
 
 The storyline of Diablo II is played through four acts. Each act follows a predetermined path with preselected quests, although some quests are optional. Each act culminates with the destruction of a boss monster, upon which the player proceeds to the next act.
 
@@ -117,7 +190,7 @@ We create three skill trees each with five skills. One based on melee attacks, a
 ![Summoning](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Skill_Tree_Summ.png)
 
 ###Martial Blood###
-Intrinsic to the Vampire's arsenal of abilities is her incredible prowess in the mysterious Martial Arts style of the Vlad Tepes. Martial Blood skills come in two forms, Charge-up Skills and Finishing Moves. A Charge-up Skill is an attack that adds a "blood charge" for each successive hit within a short time frame. While each Charge-up attack deals normal damage, the blood charge continue to accumulate until triggered or until the time limit runs out. To trigger the accumulated blood, strike a monster with either a normal attack or one of the Finishing Moves. A Finishing Move doesn't just trigger the release of the accumulated blood charges-it also adds a powerful effect of its own. Furthermore, by building up a succession of different Charge-up Skills, Vampires can generate a potent combination of effects.
+Intrinsic to the Vampire's arsenal of abilities is her incredible prowess in the mysterious Martial Arts style of the Vlad Tepes. Martial Blood skills come in two forms, Charge-up Skills and Finishing Moves. A Charge-up Skill is an attack that adds a "blood charge" for each successive hit within a short time frame. While each Charge-up attack deals normal damage, the blood charge continue to accumulate until triggered or until the time limit runs out. To trigger the accumulated blood, strike a monster with one of the Finishing Moves. A Finishing Move doesn't just trigger the release of the accumulated blood charges-it also adds a powerful effect of its own.
 
 **· Stinging strike:**
 
@@ -214,4 +287,3 @@ Summon a Golem of blood.
 * Required Pure Blood: 2.000
 * Prerequisites: None
 * Allows to transform into a giant bat! You will be consuming “x” Blood Charges per second, when it reaches zero return to your humanoid form.
-
