@@ -107,7 +107,7 @@ We finished the 0.2 version.
 
  * Postmortem Sprint:
 
-Anem massa lents
+We go very slowly.
 
 ## * 5th Sprint: 07/04/16
  * Points:
@@ -118,52 +118,64 @@ We finished the 0.3 version.
 
  * Postmortem Sprint:
 
-Anem massa lents
+We go very slowly.
 
 ## * 6th Sprint: 09/04/16
  * Points:
 
-Acabem la versio 0.4
+We finish the 0.4 version.
 
  * Postmortem Sprint:
+
+We have to do a lot of things.
 
 ## * 7th Sprint: 16/04/16
  * Points:
 
-Acabem la versió 0.5
+Finish up version 0.5
 
  * Postmortem Sprint:
 
-Hem anat molt justos de temps, però hem complert els objectius
+we have been very short of time , but we have met the objectives
 
 ## * 8th Sprint: 20/04/16
  * Points:
-
-Preparem la versió 0.6 per el dissabte 23 d'Abril. Ens centrem amb el personatge i arreglar Bugs.
+Prepare to version 0.6 on April 23. We focus on character and fix bugs.
 
  * Postmortem Sprint:
 
-Hem d'aconseguir acabar la 0.6 el dissabte si o si
-
+We need to finish 0.6.
 
 ## * 9th Sprint: 26/04/16
  * Points:
 
-Parlar de totes les versions.
+Speaking of all versions.
 
  * Postmortem Sprint:
 
-No hem aconseguit la versio 0.6, mala organització de temps.
+We reached version 0.6 , poor organization of time.
 
 ## * 10th Sprint: 30/04/16
  * Points:
 
-Objectius de cadascun
+A lot of work to do, a new bugs to fix.
 
  * Postmortem Sprint:
 
-No tenim temps
+We don't have time.
 
+## * 11th Sprint: 08/05/16
+ * Points:
+
+We ended Monday 0.6 , we are in between the 0.7 and 0.8 .
+We are fixing many bugs that have arisen .
+
+
+ * Postmortem Sprint:
+
+Tomorrow night we do 0.7 .
+Friday we had 0.9 .
+Division of labor .
 # Log average estimation-deviation
 
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/deviation.PNG)
