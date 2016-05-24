@@ -181,10 +181,16 @@ Division of labor .
 ## * 12th Sprint: 24/05/16
  * Points:
 Talk to each task to deliver the final milestone. 1.0
+First, say Ausias to put cards on Trello about 2 past weeks.
+1st part, say each one to do last week.
+2nd part say each one to do during this week.
+
+
 
  * Postmortem Sprint:
 
 Javi's no assists, because he arrives at 18:30. I(Guillem) will say him the Sprint.
+Guillem from Thursday 26 may 21:00 hours will not be available until Monday 30 May, because he will go to a wedding in Sevilla.
 
 
 
