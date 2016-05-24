@@ -176,6 +176,17 @@ We are fixing many bugs that have arisen .
 Tomorrow night we do 0.7 .
 Friday we had 0.9 .
 Division of labor .
+
+## * 12th Sprint: 24/05/16
+ * Points:
+Talk to each task to deliver the final milestone. 1.0
+
+ * Postmortem Sprint:
+
+Javi's no assists, because he arrives at 18:30. I(Guillem) will say him the Sprint.
+
+
+
 # Log average estimation-deviation
 
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/deviation.PNG)
