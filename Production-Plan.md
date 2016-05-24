@@ -277,3 +277,7 @@ If it's a longer term thing, add a project card (see above). If it's a quicker t
 --------------------------
 
 ![trello card example](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/examplecard.PNG)
+
+8: How to inform on slack of every sprint task
+--------------------------
+![trello card slack inforamtion](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/sprintslack.PNG)
