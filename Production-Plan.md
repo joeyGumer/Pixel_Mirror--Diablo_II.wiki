@@ -191,13 +191,18 @@ Javi's no assists, because he arrives at 18:30. I(Guillem) will say him the Spri
 
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/deviation.PNG)
 
+How to use Trello Board
+===============================
+
 *The goal of this board is to give Pixel Mirror team a high level overview of what's happening throughout the project, with the ability to find details when they want to. Here's how it's supposed to work:*
 
-CYCLE OF LIFE CARD
+Cycle of life card
 ===============================
 
 1: Labels
 ----------------
+
+![Trello labels board](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/labels.PNG)
 
 - **ART:** When the card is about Art & Concept Art.
 - **DESIGN:** When the card is about design.
@@ -262,10 +267,13 @@ If it's a longer term thing, add a project card (see above). If it's a quicker t
 6: Emergency
 ----------------
 
-- For immediate assistance visit the #pixelmirror channel in slack or contact with the Management person @guillemmunoz
-
-[For more information visit Wikis Page on GitHub] (https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki).
+- For immediate assistance visit the  [#pixelmirror channel in slack] (https://project2citm.slack.com/messages/pixel_mirror/) or contact with the Management person @guillemmunoz
 
 [For more information about user stories] (http://scaledagileframework.com/story/).
 
 [For more information about scrum management] (https://theagilecoder.wordpress.com/2013/11/11/how-to-set-up-trello-board-for-scrum/).
+
+7: Example of Trello card
+--------------------------
+
+![trello card example](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/examplecard.PNG)
