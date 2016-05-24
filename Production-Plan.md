@@ -179,3 +179,82 @@ Division of labor .
 # Log average estimation-deviation
 
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/deviation.PNG)
+
+*The goal of this board is to give Pixel Mirror team a high level overview of what's happening throughout the project, with the ability to find details when they want to. Here's how it's supposed to work:*
+
+CYCLE OF LIFE CARD
+===============================
+
+1: Labels
+----------------
+
+- **ART:** When the card is about Art & Concept Art.
+- **DESIGN:** When the card is about design.
+- **UI:** Put this label when is about User interface.
+- **CODE:** When the card is about Code.
+- **URGENT:** Put this label if the card have high priority.
+- **DOCUMENTATION:** Put this label if the card is about fill documents.
+- **BUG:** Only apply if is about Code Card, and occurs a problem.
+
+*You can put one or more labels in the same card.*
+
+2: Lists
+----------------
+
+- **Prototype backlog:** This is the column where the team can begin planning for the next sprint without interfering with current sprint activities. More refined estimates can be applied and stories can be broken down. Once estimates are applied, the total points wrap up into the list header to show you the size of the sprint.
+- **Sprint Backlog:** Is the work that needs to be done right now.These are the stories that the team can pull from and assign themselves to
+- **In Progress:** Stories actively being worked on should be in this list, and the members working on the story should assign themselves to the card.
+- **Ready to verify:** Test and accept for all of us.
+- **Done:**  Work completed that has passed all acceptance testing can be moved to Done.
+
+3: User Stories
+----------------
+
+*The card can then be used to track details of the story, estimates, and who is working on the story.*
+
+- **Points:** the story points are placed in the title in parentheses *((5))*, are  the difficult that can will be following this 3 questions(1-100):
+ - **Volume** - How much is there?
+ - **Complexity** - How hard is it?
+ - **Knowledge** - What's no know?
+ 
+- **Expended effort:** is tracked in the title in brackets *([0:30])*.
+- Add the corresponding label.
+- Especific text if is about Code, follow this example:  NameOfArchive.extension if not maximum **3 words**.
+ - Add the member or members who handle this card.
+- In the **description card** follow this steps:
+  - As a <type of user>, I can <activity> so that <business value>.
+  - **Acceptance criteria:** Must do list.
+  - Put links for more information if is necessary.
+- **Checklists:** Lists of the functions or things to do.
+- If there is a hard deadline set a due date.
+- **After end task but no finish:** put the real duration or amount duration on the description with this example:
+  - *Week/day Ending: 3/20  Real time: 45 min*
+    - *Decided to use Box2D functions as phisics of collisions*
+    - *I implement another function on console.*
+
+4: Comments
+----------------
+
+-Are only to advice other members.
+
+5: Questions
+----------------
+
+*How will I know when this board has updates?*
+
+You've got a couple options here. You could subscribe. Otherwise, just check it once in a while. If this works the way I hope it will, you should be able to just read back through the activity feed to see what has happened recently.
+
+*I'm working on things that aren't covered on this board. How do I tell people about them?*
+
+If it's a longer term thing, add a project card (see above). If it's a quicker thing, make sure it's mentioned in Standup or revision Skype.
+
+6: Emergency
+----------------
+
+- For immediate assistance visit the #pixelmirror channel in slack or contact with the Management person @guillemmunoz
+
+[For more information visit Wikis Page on GitHub] (https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki).
+
+[For more information about user stories] (http://scaledagileframework.com/story/).
+
+[For more information about scrum management] (https://theagilecoder.wordpress.com/2013/11/11/how-to-set-up-trello-board-for-scrum/).
