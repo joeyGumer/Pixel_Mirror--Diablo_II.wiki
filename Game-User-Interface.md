@@ -52,7 +52,7 @@ The player can open the character's stats by pressing the key C set by default o
 
 
 ### Inventory
-https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/inventory.png
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/inventory.png)
 The player can open the inventory by pressing the key I set by default or through the minipanel. The inventory is split in two sections: the top one, that shows the items that the character has equipped, being those, in order by appearance from left to right: gems, armor,  jewelry and at the bottom the runes; the bottom one, showing the grid where the items that the player collects are shown. If, for instance, the player wants to put a gem on the armor position, the armor will turn red, showing that it's not its place, the position will turn green if an object can be placed there and red if it can not.
 The inventory can be closed pressing the button placed at the bottom left corner of the window, using the key I set by default or through the minipanel.
 
