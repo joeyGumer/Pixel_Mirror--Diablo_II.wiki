@@ -3,7 +3,7 @@
 
 *  Each version of the software will have an internal test. 
 *  When the prototype is ready we will have one extra internal test and one external test with a minimum of 5 external testers.
-*  When the alpha is ready we will have two extra internal tests and two more external tests.
+*  When the alpha is ready we will have two extra internal tests and two more external tests.[External test](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/wiki/0.9-External-test-feedback-conclusions)
 *  We will also have testing between versions.
 
 **How the testing will be implemented?**
