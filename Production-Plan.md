@@ -288,3 +288,7 @@ If it's a longer term thing, add a project card (see above). If it's a quicker t
 8: How to inform on slack of every sprint task
 --------------------------
 ![trello card slack inforamtion](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/sprintslack.PNG)
+
+9: Definition of Done
+--------------------------
+Every card will not finish until Guillem pass all the hours to the SpreadSheet file Log average estimation-deviation and he move to Done list
