@@ -206,99 +206,98 @@ We create three skill trees each with five skills. One based on melee attacks, a
 ![Summoning](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Skill_Tree_Summ.png)
 
 ###Martial Blood###
-Intrinsic to the Vampire's arsenal of abilities is her incredible prowess in the mysterious Martial Arts style of the Vlad Tepes. Martial Blood skills come in two forms, Charge-up Skills and Finishing Moves. A Charge-up Skill is an attack that adds a "blood charge" for each successive hit within a short time frame. While each Charge-up attack deals normal damage, the blood charge continue to accumulate until triggered or until the time limit runs out. To trigger the accumulated blood, strike a monster with one of the Finishing Moves. A Finishing Move doesn't just trigger the release of the accumulated blood charges-it also adds a powerful effect of its own.
 
 **· Stinging strike:**
 
-* Required Pure Blood: 1.500
-* Prerequisites: None
-* Charge-up Skill: Through extensive training in blood vessels, Vampires have developed the ability to perceive pathways where more blood flows in their foes and target these locations for especially devastating attacks.
+* **Required Pure Blood:** 1.500
+* **Prerequisites:** None
+* **Charge-up Skill:** through extensive training in blood vessels, Vampires have developed the ability to perceive pathways where more blood flows in their foes and target these locations. Powerful strike.
 
 **· Bat Strike:**
 
-* Required Pure Blood: 2.500
-* Prerequisites: Stinging Strike
-* Charge-Up Skill: A properly trained Vampire can focus her mind to draw upon the ambient energies surrounding her. Using this skill she can drain her adversary life.
+* **Required Pure Blood:** 2.500
+* **Prerequisites:** Stinging Strike
+* **Charge-Up Skill:** a properly trained Vampire can focus her mind to draw upon the ambient energies surrounding her. Using this skill she can drain her adversary life. Powerful strike that heals.
 
 **· Red Talon (kick):**
 
-* Required Pure Blood: 1.500
-* Prerequisites: None
-* Finishing Move: An assassin Vampire is taught to utilize her entire body as a weapon-using this skill, she lets loose a powerful kick to send her opponents flying.
+* **Required Pure Blood:** 1.500
+* **Prerequisites:** None
+* **Finishing Move:** an assassin Vampire is taught to utilize her entire body as a weapon using this skill. Powerful kick.
 
 **· Soul of Ice (kick):**
 
-* Required Pure Blood: 2.500
-* Prerequisites: Red Talon
-* Finishing Move: The Vampire absorbs the essence for every strike that’s why she is able to chill opponents because of blood loss.
+* **Required Pure Blood:** 2.500
+* **Prerequisites:** Red Talon
+* **Finishing Move:** the Vampire absorbs the essence for every strike that’s why she is able to chill opponents because of blood loss. Kick that slows the enemies.
 
-**· Transylvania Arts:**
+**· Krobus Arts:**
 
-* Required Pure Blood: 2.000
-* Prerequisites: Stinging strike & Red Talon
-* Improvement: This mighty skill allows the Vampire trained in its arts to prepare an attack that gives off powerful ancestral energies.
+* **Required Pure Blood:** 2.000
+* **Prerequisites:** None
+* **Improvement:** this mighty skill allows the Vampire trained in its arts to prepare an attack that gives off powerful ancestral energies. The next basic attacks are more powerful.
 
 
 ###Blood Spells
 
 **· Blood Arrow:**
 
-* Required Pure Blood: 1.500
-* Prerequisites: None
-* Charge-up Skill: The Blood Arrow is among the first spell a young Vampire must learn before traveling out into the known world. Gathering a small amount of blood, the Vampire hurls darts of blood at those who would seek to injure her. [Projectile]
+* **Required Pure Blood:** 1.500
+* **Prerequisites:** None
+* **Charge-up Skill:** gathering a small amount of blood, the Vampire hurls darts of blood at those who would seek to injure her. Throws a blood projectile at the chosen direction.
 
 **· Bloodbomb:**
 
-* Required Pure Blood: 2.500
-* Prerequisites: Blood Arrow
-* Charge-up Skill: Once she has learned the basic incantation of this spell, the Sorceress can collect a large amount of blood and contain it within a globe of energy. Discharging it toward her enemy, those energies are released in a devastating explosion upon impact. [Projectile][Area]
+* **Required Pure Blood:** 2.500
+* **Prerequisites:** Blood Arrow
+* **Charge-up Skill:** the Vampire can collect a large amount of blood and contain it within a globe of energy, those energies are released in a devastating explosion upon impact. Throws a big blood projectile at the chosen direction.
 
 **· Vampire breath:**
 
-* Required Pure Blood: 1.500
-* Prerequisites: None
-* Finishing Move: Using this spell, a Vampire can reach into the depths of her being and issue forth a gout of blood, damaging any opponents standing within its reach. [Cone]
+* **Required Pure Blood:** 1.500
+* **Prerequisites:** None
+* **Finishing Move:** using this spell, a Vampire can reach into the depths of her being and issue forth a gout of blood, damaging any opponents standing within its reach. Damage the enemies found within its area.
 
 **· Red Feast:**
 
-* Required Pure Blood: 2.500
-* Prerequisites: Vampire breath or Blood Arrow
-* Finishing Move: The Vampire is able to suck the blood of more than one enemy to recover large amount of life, standing still during the course. [Area]
+* **Required Pure Blood:** 2.500
+* **Prerequisites:** Vampire breath or Blood Arrow
+* **Finishing Move:** the Vampire is able to suck the blood of more than one enemy to recover large amount of life, standing still during the course.
 
-**· Clotted blood Skin:**
+**· Herd of bats:**
 
-* Required Pure Blood: 2.000
-* Prerequisites: None
-* Improvement: The Vampire can form a protective skin of coagulated blood to reduce received damage. This spell will spend Blood Charge per second, when charges reach zero or have passed their time effect, the bonus will disappear. [Improvement]
+* **Required Pure Blood:** 2.000
+* **Prerequisites:** None
+* **Improvement:** invokes a herd of bats in an area, which attack the enemies inside. Deal damage over time.
 
 ###Night passives
 
-* **Shadows walker:**
+**. Lust:**
 
-* Required Pure Blood: 1.500
-* Prerequisites: None
-* Becoming momentarily invisible and untargetable. When time reach zero or the player attacks an enemy, the skill will stop.
+* **Required Pure Blood:** 1.500
+* **Prerequisites:** None
+* **Passive:** your Basic Attack generates an additional Blood Charge, increasing the maximum Life at the same time.
 
-* **Undead:**
+**. Undead:**
 
-* Required Pure Blood: 2.500
-* Prerequisites: Lust
-* When you receive fatal damage, you instead become immune to damage, gain “x”% increased damage and gain “x” Life per Kill for 4 seconds. This effect may occur once every 60 seconds.
+* **Required Pure Blood:** 2.500
+* **Prerequisites:** Lust
+* **Passive:** when you receive fatal damage, you instead become immune to damage, gain “x”% increased damage and gain “x” Life per Kill for 4 seconds. This effect may occur once every 60 seconds.
 
-* **Lust:**
+**. Shadows walker:**
 
-* Required Pure Blood: 1.500
-* Prerequisites: None
-* Your Basic Attack generates an additional Blood Charge, increasing the maximum Life at the same time.
+* **Required Pure Blood:** 1.500
+* **Prerequisites:** None
+* **Improvement:** becoming momentarily invisible and untargetable. When time reach zero or the player attacks an enemy, the skill will stop.
 
-* **Clotted blood skin:**
+**· Clotted blood Skin:**
 
-* Required Pure Blood: 2.500
-* Prerequisites: Shadows walker
-* The Vampire can form a protective skin of coagulated blood to reduce received damage.
+* **Required Pure Blood:** 2.000
+* **Prerequisites:** Shadows Walker
+* **Improvement:** the Vampire can form a protective skin of coagulated blood to reduce received damage. This spell will spend Blood Charge per second, when charges reach zero or have passed their time effect, the bonus will disappear.
 
-* **Night ward:**
+**. Night ward:**
 
-* Required Pure Blood: 2.000
-* Prerequisites: None
-* As long as you have not taken damage for the last 5 seconds, you gain a protective shield that absorbs the next “x”% of your Life in damage. This effect may occur once every 60 seconds. 
+* **Required Pure Blood:** 2.000
+* **Prerequisites:** None
+* **Passive:** as long as you have not taken damage in the last 5 seconds you gain a protective shield that absorbs the next “x”% of your Life in damage. This effect may occur once every 60 seconds. 
