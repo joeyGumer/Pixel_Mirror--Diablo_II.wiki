@@ -4,6 +4,8 @@
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/main_menu.png)
 * **New game**. (It allows the player to play Diablo II: Blood Harvest)
 
+* **Load game**. (This button allows the player to load its last saved game. Keep in mind that this button will appear between **New game** and **Controls** once the player saves the game using the **game's menu** in-game)
+
 * **Controls**. (A window appears that allows the player to look the controls set by default and change them to ease its use)
    * If the player clicks on the name function, he will be able to press any other key and assign that key to the function pressed.
    * If the player presses **Controls** again, the window will disappear. 
@@ -13,7 +15,7 @@
 ### In-game menu
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/game_menu.png)
 
-* Save and exit game. (Saves the game and brings the player back to the **main menu**)
+* Save and exit game. (Saves the game and brings the player back to the **main menu**. This will triggers the **load button** appearance at the **main menu**, when pressed it will load the saved game)
 
 * Return to game. (Closes the **game's menu** and the player can keep playing)
 
