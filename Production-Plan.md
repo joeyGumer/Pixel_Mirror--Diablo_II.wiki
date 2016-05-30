@@ -198,6 +198,8 @@ Guillem from Thursday 26 may 21:00 hours will not be available until Monday 30 M
 
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/WorkDeveloper.PNG)
 
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/estimatedHours.PNG)
+
 How to use Trello Board
 ===============================
 
