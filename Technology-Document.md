@@ -148,11 +148,16 @@ Releases of each version of the game
 ###Version 0.5###
 *13/04/16*
 
-* Character attack implemented.
-* Character attack and damage animation.
-* Simple NPCs (VERY OPTIONAL)
-* New enemy
-* Pickable gold (VERY OPTIONAL)
+* Inventory.
+* Drawing layered.
+* Boss.
+* Enemies.
+* Attack enemies.
+* Dungeon map.
+* Animation Character.
+* Stamina Character.
+* Damage taken Character.
+* Object on inventory( drag and drop).
 
 ###Version 0.6###
 *04/05/16*
@@ -182,7 +187,6 @@ Releases of each version of the game
 *12/05/16*
 
 * Add Graphical User interface Skills. 
-* Fix Bug busting.
 * UI minor fixes.
 * Map dungeon.
 * Map outdoor.
@@ -209,16 +213,16 @@ Releases of each version of the game
 *30/05/16*
 
 * Three possible stages (player has to play two of them to win the game):
-* 2 Dungeons.
-* 1 Outdoor.
+** 2 Dungeons.
+** 1 Outdoor.
 * Fully functional skills.
 * Improve skills if upgraded more than once (from level 1 to level 5).
 * Spells with particles.
 * Save & Load.
 * Game balancing.
 * Feedback.
-* When player is able to upgrade a skill.
-* When an item can’t be picked.
+** When player is able to upgrade a skill.
+** When an item can’t be picked.
 * Reprogrammable keys.
 
 ##Build delivery method##
