@@ -213,16 +213,16 @@ Releases of each version of the game
 *30/05/16*
 
 * Three possible stages (player has to play two of them to win the game):
-** 2 Dungeons.
-** 1 Outdoor.
+ * 2 Dungeons.
+ * 1 Outdoor.
 * Fully functional skills.
 * Improve skills if upgraded more than once (from level 1 to level 5).
 * Spells with particles.
 * Save & Load.
 * Game balancing.
 * Feedback.
-** When player is able to upgrade a skill.
-** When an item can’t be picked.
+ * When player is able to upgrade a skill.
+ * When an item can’t be picked.
 * Reprogrammable keys.
 
 ##Build delivery method##
