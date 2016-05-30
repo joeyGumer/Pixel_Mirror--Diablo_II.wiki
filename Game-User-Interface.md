@@ -44,5 +44,32 @@
 
 * **Blood charges**. It shows the actual character's amount of blood charges. Those are used to use some skills. Other skills are used to gain those blood charges.
 
+
+## In-game windows
+### Character's stats
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/stats.png)
+The player can open the character's stats by pressing the key C set by default or through the minipanel. There are shown all the stats that the characer has, and they will be affected, positively or negatively, by the items that the player equips on its character. The character's stats can be closed pressing the button placed at the bottom right corner of the window, using the key C set by default or through the minipanel.
+
+
+### Inventory
+https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/inventory.png
+The player can open the inventory by pressing the key I set by default or through the minipanel. The inventory is split in two sections: the top one, that shows the items that the character has equipped, being those, in order by appearance from left to right: gems, armor,  jewelry and at the bottom the runes; the bottom one, showing the grid where the items that the player collects are shown. If, for instance, the player wants to put a gem on the armor position, the armor will turn red, showing that it's not its place, the position will turn green if an object can be placed there and red if it can not.
+The inventory can be closed pressing the button placed at the bottom left corner of the window, using the key I set by default or through the minipanel.
+
+
+### Skill tree
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/skills1.png)
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/skills2.png)
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/skills3.png)
+The player can open the skill tree by pressing the key S set by default or through the minipanel. The skilltree contains three branches: Martial Blood, Blood Spells and Night Summoning or Night Passives. The skills have a maximum level of 5, the level is shown using those labels as seen on the images (all set to 0 on the first and second one). When hovering over a skill, it will show its price and also what it does. On the Martial Blood branch, the player can press the button situated on the bottom left corner of the branch in order to close the window or pressing the key S set by default or through the minipanel.
+
 ## Additional comments
+### Pure blood
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/pureblood.png)
+On the top left corner of the screen there is a number that will increase every time we kill an enemy. This number represents the Pure Blood that the player has, the currency used on unlocking and upgrading skills.
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/skills3.png)
+
+
+### Information windows
+
 In addition to all of these components, the Diablo II's user interface also contains windows that display the name and the information of the objects found by the player and also information about buttons of the **minipanel** and the stats of the **character's stats window** (set C by default). The mouse has also a different aspect that change if the player clicks somewhere within the game screen in any level including the **game menu**.
