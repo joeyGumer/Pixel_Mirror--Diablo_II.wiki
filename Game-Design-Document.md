@@ -258,3 +258,41 @@ We create three skill trees each with five skills. One based on melee attacks, a
 * **Passive:** as long as you have not taken damage in the last 5 seconds you gain a protective shield that absorbs the next “x”% of your Life in damage. This effect may occur once every 60 seconds.
 
 ![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Night%20Ward.png)
+
+##Enemies##
+
+####Regular Enemies
+
+**. Wolf:** fast, agile and with a moderate damage.
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Wolf.png)
+
+**. Crawler:** slow but strong.
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Crawler.png)
+
+**. Council Member:** strong melee enemy with a range spell.
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Council%20Member.png)
+
+**. Death:** wolf Summoner with a range attack.
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Death(Summoner).png)
+
+**. Fallen Shaman:** ranged enemy.
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Shaman.png)
+
+####Boss Enemies
+
+**. Crawler Nest:** a nest able to expel acid to attack and summon crawlers.
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Nest.png)
+
+**. Andariel:** fearsome Sorceress of the underworld noted for its powerful ranged attack.
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Andariel.png)
+
+**. Izual:** dragon warrior efficient in short distances.
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Izual.png)
