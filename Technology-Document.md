@@ -172,11 +172,11 @@ Releases of each version of the game
 ###Version 0.7###
 *09/05/16*
 
-*Ranged attack.
-*New items.
-*New inventory.
-*Skill tree.
-*Character stats.
+* Ranged attack.
+* New items.
+* New inventory.
+* Skill tree.
+* Character stats.
 
 ###Version 0.8###
 *12/05/16*
