@@ -196,7 +196,7 @@ Guillem from Thursday 26 may 21:00 hours will not be available until Monday 30 M
 
 # Log average estimation-deviation
 
-![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/deviation.PNG)
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Production%20Plan/WorkDeveloper.PNG)
 
 How to use Trello Board
 ===============================
