@@ -28,79 +28,20 @@ When you pick up an item, the item goes into your character’s Inventory. You c
 
 Backpack - The large area near the bottom of the screen is your character’s backpack. Items of different sizes take up varying amounts of room in your backpack. Careful packing and rearrangement can maximize the amount you can carry, but from time to time you must decide what to carry or even what to simply throw on the ground.
 
-To equip wearable items, simply pick up the item from your inventory and drop it onto the appropriate location on your character.
+To equip wearable items, simply pick up the item from your inventory and drop it onto the appropriate location on your character. Only the equipped objects will change the attributes.
 
-###Diablo II: Blood Harvest
-
-Only the equipped objects will change the attributes.
-
-####Items will be distributed by their rarity:
+Items will be distributed by their rarity:
 * **Common items:** low attributes.
 * **Rare Items:** regular attributes.
 * **Legendary Items:** high attributes.
 
 ####Item type:
 
-**Equipables:**
-* Jewelry.
-* Runes.
-* Gems.
-* Armor Sets.
-
-**Consumables:**
-* HP potion.
-* Blood Charges potion (“mana”).
-* Strength potion (buff attribute during 15-20 seconds).
-* Dexterity potion (buff attribute during 15-20 seconds).
-* Intelligence potion (buff attribute during 15-20 seconds).
-* Vitality potion (buff attribute during 15-20 seconds).
-
 ####The equipment areas on your character include:
 * **1 Armor:** This is where you equip any Armor set.
 * **3 Jewelry:** This is where you equip any Jewelry.
 * **3 Runes:** This is where you equip any Rune.
 * **3 Gems:** This is where you equip any Gem.
-
-#### 3 Armor Sets:
-When an armor set is equipped the sprite will change according to the equipped armor.
-* **Common Armor:** -5% received damage.
-* **Rare Armor:** - 15% received damage.
-* **Legendary Armor:** - 25% received damage.
-
-####Jewelry, Runes and Gems will be distributed like this:
-* 3-5 Strength Objects.
-* 3-5 Dexterity Objects.
-* 3-5 Intelligence Objects.
-* 3-5 Vitality Objects.
-* 3-5 Luck Objects.
-* 10 Combined Objects:
-* .-  1 Strength + Dexterity.
-* .-  1 Strength + Intelligence.
-* .-  1 Strength + Vitality.
-* .-  1 Strength + Luck.
-* .-  1 Dexterity + Intelligence.
-* .-  1 Dexterity + Vitality.
-* .-  1 Dexterity + Luck.
-* .-  1 Intelligence + Vitality.
-* .-  1 Intelligence + Luck.
-* .-  1 Vitality + Luck.
-
-Another section of your inventory displays how much Pure Blood your character is carrying. NPC vendors trade Pure Blood for equipment and supplies.
-
-###Diablo II:
-
-The equipment areas on your character include:
-* **Head:** This is where you equip any helms, caps…
-* **Body:** This is where you equip body armor.
-* **Right Arm:** This is where you equip a weapon.
-* **Left Arm:** This is where you normally equip a shield.
-* **Hands:** The hands may be equipped with gloves.
-* **Waist:** Belts may be equipped here to improve defense and increase the number of potions or scrolls that may be carried.
-* **Feet:** The feet may be equipped with boots.
-* **Neck:** Amulets and necklaces may be equipped to imbue the wearer with special powers.
-* **Fingers:** Rings often contain powerful magic properties.
-
-Another section of your inventory displays how much gold your character is carrying. NPC vendors trade gold for equipment, services, and supplies. The Gold button allows you to select an amount of gold to drop onto the ground, deposit into your Stash, or offer in trade with another player.
 
 ##Skill Management
 
@@ -110,32 +51,11 @@ There are three Skill trees and your character will be able to specialize in dif
 
 Your character doesn't level up, you just can upgrade your skills using Pure Blood and increasing its power.
 
-###Diablo II:
-
-Skill trees are unique for each class, and your character will be able to specialize in different skills, which will determine how you should distribute level-up points. It will not be possible to learn every skill, so each character will be forced to specialize.
-
-Each time your character levels up, you receive 5 attribute points and 1 skill point, which are up to your discretion to distribute. Strength points affect your damage, dexterity points affect your ability to hit and avoid getting hit, Vitality points affect your life, and Energy points affect your mana.
-
-**Skill Synergy Bonuses:**
-* Synergy bonuses will boost the effectiveness of the higher-level skills based upon the number of points you place in lower-level skills. This gives players an incentive to use their skill points earlier in the game, rather than keeping them, and using them only for high-level skills. If a skill has a Synergy, the other skills that will help improve the skill will be listed.
-
 ##Quests and narrative structure##
 
 ###Diablo II: Blood Harvest
 
 The storyline of Diablo II Blood Harvest is played through permanent death and randomization. Permanent death meaning that once the player dies, nothing comes back. It’s like the game restarts completely. Randomization means that any time a player turns on the game, it’s a completely new experience with each level being different than the last play through.
-
-###Diablo II:
-
-The storyline of Diablo II is played through four acts. Each act follows a predetermined path with preselected quests, although some quests are optional. Each act culminates with the destruction of a boss monster, upon which the player proceeds to the next act.
-
-The quests are a series of missions of which most are integral to proceeding in the single-player game. For example, without the Cube, the Khalim's Heart, Eye and Brain, and Khalim's Flail, the single-player character cannot get beyond Act III. However, in multiplayer, an advanced character can open a Town Portal from a waypoint beyond the blocked part, enabling a less-experienced player to bypass the quest entirely.
-
-Other quests, such as The Forgotten Tower, Lam Esen's Tome or Betrayal of Harrogath are entirely optional and may be skipped altogether without affecting the story's development.
-
-Players are advised to complete all quests, so that the game's story can be developed to the fullest.
-
-Unlike Diablo I, where the monsters all stay dead once killed, if you save-and-exit and return to the game, all of the killed creatures have respawned. Even the boss monsters that you killed for the quest will have respawned as well.
 
 ##Controls##
 
@@ -199,10 +119,6 @@ The vampire has stats that are affected by the items that the player obtains and
 ###Skill tree###
 
 We create three skill trees each with five skills. One based on melee attacks, another on spells and the last on summoning.
-
-![Martial Blood](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Skill_Tree_Martial_Blood.png)
-![Blood Spells](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Skill_Tree_Blood%20Spells.png)
-![Summoning](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Skill_Tree_Summ.png)
 
 ###Martial Blood###
 
