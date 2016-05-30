@@ -57,8 +57,6 @@ Items will be distributed by their rarity:
 
 ##Skill Management
 
-###Diablo II: Blood Harvest
-
 There are three Skill trees and your character will be able to specialize in different skills, which will determine how you should distribute Pure Blood points. It will not be possible to specialize in every skill, so each character will be forced to spend their points on especific skills.
 
 Your character doesn't level up, you just can upgrade your skills using Pure Blood and increasing its power.
@@ -116,6 +114,7 @@ The storyline of Diablo II Blood Harvest is played through permanent death and r
 
 ###Stats###
 The vampire has stats that are affected by the items that the player obtains and equips. Every bit of information can be found in-game pressing C by default, which opens the stats panel:
+
 * **Class name:** this shows the name of the class that is being used, in this case, the Vampire class.
 * **Pure blood:** this panel shows the amount of pure blood that the player has. This is the currency used to buy skills  and upgrade them. To do so, it is necessary to press the key S set by default.
 * **Life:** it shows the current and the total life of the character.
@@ -128,103 +127,134 @@ The vampire has stats that are affected by the items that the player obtains and
 * **Luck:** the luck increases the quality and quantity of the items dropped by the enemy creatures.
 * **Resistance:** the resistance represents the total armor of the character.
 
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Attributes.png)
+
 ###Skill tree###
 
 We create three skill trees each with five skills. One based on melee attacks, another on spells and the last on summoning.
 
 ###Martial Blood###
 
-**· Stinging strike:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_1.2.1.png)**· Stinging strike:**
 
 * **Required Pure Blood:** 1.500
 * **Prerequisites:** None
 * **Charge-up Skill:** through extensive training in blood vessels, Vampires have developed the ability to perceive pathways where more blood flows in their foes and target these locations. Powerful strike.
 
-**· Bat Strike:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Stinging%20Strike.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_1.2.2.png)**· Bat Strike:**
 
 * **Required Pure Blood:** 2.500
 * **Prerequisites:** Stinging Strike
 * **Charge-Up Skill:** a properly trained Vampire can focus her mind to draw upon the ambient energies surrounding her. Using this skill she can drain her adversary life. Powerful strike that heals.
 
-**· Red Talon (kick):**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Bat%20Strike.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_1.1.1.png)**· Wild Talon (kick):**
 
 * **Required Pure Blood:** 1.500
 * **Prerequisites:** None
 * **Finishing Move:** an assassin Vampire is taught to utilize her entire body as a weapon using this skill. Powerful kick.
 
-**· Soul of Ice (kick):**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Wild%20Talon.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_1.1.2.png)**· Soul of Ice (kick):**
 
 * **Required Pure Blood:** 2.500
 * **Prerequisites:** Red Talon
 * **Finishing Move:** the Vampire absorbs the essence for every strike that’s why she is able to chill opponents because of blood loss. Kick that slows the enemies.
 
-**· Krobus Arts:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Soul%20of%20Ice.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_1.3.1.png)**· Krobus Arts:**
 
 * **Required Pure Blood:** 2.000
 * **Prerequisites:** None
 * **Improvement:** this mighty skill allows the Vampire trained in its arts to prepare an attack that gives off powerful ancestral energies. The next basic attacks are more powerful.
 
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Krobus.png)
 
 ###Blood Spells
 
-**· Blood Arrow:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_2.1.1.png)**· Blood Arrow:**
 
 * **Required Pure Blood:** 1.500
 * **Prerequisites:** None
 * **Charge-up Skill:** gathering a small amount of blood, the Vampire hurls darts of blood at those who would seek to injure her. Throws a blood projectile at the chosen direction.
 
-**· Bloodbomb:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Blood%20Arrow.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_2.1.2.png)**· Bloodbomb:**
 
 * **Required Pure Blood:** 2.500
 * **Prerequisites:** Blood Arrow
 * **Charge-up Skill:** the Vampire can collect a large amount of blood and contain it within a globe of energy, those energies are released in a devastating explosion upon impact. Throws a big blood projectile at the chosen direction.
 
-**· Vampire breath:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Bloodbomb.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_2.2.1.png)**· Vampire breath:**
 
 * **Required Pure Blood:** 1.500
 * **Prerequisites:** None
 * **Finishing Move:** using this spell, a Vampire can reach into the depths of her being and issue forth a gout of blood, damaging any opponents standing within its reach. Damage the enemies found within its area.
 
-**· Red Feast:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Vampire%20breath.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_2.2.2.png)**· Red Feast:**
 
 * **Required Pure Blood:** 2.500
 * **Prerequisites:** Vampire breath or Blood Arrow
 * **Finishing Move:** the Vampire is able to suck the blood of more than one enemy to recover large amount of life, standing still during the course.
 
-**· Herd of bats:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Red%20Fest.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_3.1.1.png)**· Herd of bats:**
 
 * **Required Pure Blood:** 2.000
 * **Prerequisites:** None
 * **Improvement:** invokes a herd of bats in an area, which attack the enemies inside. Deal damage over time.
 
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Herd%20of%20Bats.png)
+
 ###Night passives
 
-**. Lust:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_3.1.2.png)**. Lust:**
 
 * **Required Pure Blood:** 1.500
 * **Prerequisites:** None
 * **Passive:** your Basic Attack generates an additional Blood Charge, increasing the maximum Life at the same time.
 
-**. Undead:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Lust.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_2.3.1.png)**. Undead:**
 
 * **Required Pure Blood:** 2.500
 * **Prerequisites:** Lust
 * **Passive:** when you receive fatal damage, you instead become immune to damage, gain “x”% increased damage and gain “x” Life per Kill for 4 seconds. This effect may occur once every 60 seconds.
 
-**. Shadows walker:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Undead.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_3.2.1.png)**. Shadows walker:**
 
 * **Required Pure Blood:** 1.500
 * **Prerequisites:** None
 * **Improvement:** becoming momentarily invisible and untargetable. When time reach zero or the player attacks an enemy, the skill will stop.
 
-**· Clotted blood Skin:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Shadows%20Walker.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_3.2.2.png)**· Clotted blood Skin:**
 
 * **Required Pure Blood:** 2.000
 * **Prerequisites:** Shadows Walker
 * **Improvement:** the Vampire can form a protective skin of coagulated blood to reduce received damage. This spell will spend Blood Charge per second, when charges reach zero or have passed their time effect, the bonus will disappear.
 
-**. Night ward:**
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Clotted%20blood.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Skill_3.3.1.png)**. Night ward:**
 
 * **Required Pure Blood:** 2.000
 * **Prerequisites:** None
-* **Passive:** as long as you have not taken damage in the last 5 seconds you gain a protective shield that absorbs the next “x”% of your Life in damage. This effect may occur once every 60 seconds. 
+* **Passive:** as long as you have not taken damage in the last 5 seconds you gain a protective shield that absorbs the next “x”% of your Life in damage. This effect may occur once every 60 seconds.
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Night%20Ward.png)
