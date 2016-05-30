@@ -222,6 +222,7 @@ Releases of each version of the game
 * Feedback.
 * When player is able to upgrade a skill.
 * When an item can’t be picked.
+* Reprogrammable keys.
 
 ##Build delivery method##
 
