@@ -12,10 +12,9 @@ Battle is conducted in real-time, using an isometric oblique top-down viewpoint.
 
 **Melee Combat:**
 * To attack a monster in the Play Area, move your cursor over the monster and left-click. If you have a melee attack set as your Left Action Icon, your character will move toward the monster and attack it.
-* You can continuously attack by placing the cursor over the target and holding down the mouse button. Your character is now locked on that target, and will pursue and continue to attack the target until it is dead, even if your cursor does not remain over the target.
 
 **Ranged Combat:**
-* When using a ranged weapon, you may wish to fire without moving. By pressing and holding down the Shift key, your character will stay in place while firing at your target. This works for all other actions as well, allowing you to stand, fight, or cast spells while remaining in place.
+* When using a ranged weapon, you to stand, fight, or cast spells while remaining in place.
 
 **Using Skills and Spells:**
 * Your character employs a variety of skills and spells that you activate by using the left and right mouse buttons. You can change which skill or spell is associated with either mouse button by left-clicking on the Left or Right Action Icons.
@@ -23,11 +22,11 @@ Battle is conducted in real-time, using an isometric oblique top-down viewpoint.
 
 ##Item Management##
 
-To pick up items or interact with objects in the world, highlight the item or object with the cursor and left-click. In this way you can open doors, unlock chests, talk to townsfolk, or pick up items on the ground.
+To pick up items or interact with objects in the world, highlight the item or object with the cursor and left-click. In this way you can pick up items on the ground.
 
 When you pick up an item, the item goes into your character’s Inventory. You can open your Inventory at any time. The Inventory screen takes up half of the Play Area. Notice that the game continues in the other half without pausing.
 
-Backpack - The large area near the bottom of the screen is your character’s backpack. Items of different sizes take up varying amounts of room in your backpack. Careful packing and rearrangement can maximize the amount you can carry, but from time to time you must decide what to carry, what to sell, or even what to simply throw on the ground.
+Backpack - The large area near the bottom of the screen is your character’s backpack. Items of different sizes take up varying amounts of room in your backpack. Careful packing and rearrangement can maximize the amount you can carry, but from time to time you must decide what to carry or even what to simply throw on the ground.
 
 To equip wearable items, simply pick up the item from your inventory and drop it onto the appropriate location on your character.
 
