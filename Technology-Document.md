@@ -155,10 +155,74 @@ Releases of each version of the game
 * Pickable gold (VERY OPTIONAL)
 
 ###Version 0.6###
+*04/05/16*
+
+* Sound enemies.
+* Sound player hit damage.
+* Sound player attack.
+* Cursor animation.
+* Change Mana for Blood.
+* Fix Hp bar.
+* Fix player run.
+* Open Skill Tree.
+* Portals.
+* Outdoor and Dungeon Map.
+* Updated HUD.
+
 ###Version 0.7###
+*09/05/16*
+
+*Ranged attack.
+*New items.
+*New inventory.
+*Skill tree.
+*Character stats.
+
 ###Version 0.8###
+*12/05/16*
+
+* Add Graphical User interface Skills. 
+* Fix Bug busting.
+* UI minor fixes.
+* Map dungeon.
+* Map outdoor.
+* Life bar scalation.
+* Particle system fix.
+* Add new types of enemies.
+* Add random respawn.
+* Add random enemies.
+
+
 ###Version 0.9###
+*13/05/16*
+
+* Two new dungeon maps.
+* Random spawn for player and enemies.
+* New enemies.
+* New bosses.
+* Skill system implemented.
+* Customizable stats.
+* New items.
+* New Minimap.
+
 ###Version 1.0###
+*30/05/16*
+
+* Three possible stages (player has to play two of them to win the game):
+* 2 Dungeons.
+* 1 Outdoor.
+* Fully functional skills.
+* Improve skills if upgraded more than once (from level 1 to level 5).
+* Spells with particles.
+* Item sprites.
+* Drop sprite.
+* Inventory sprite.
+* Save & Load.
+* Game balancing.
+* Feedback.
+* When player is able to upgrade a skill.
+* When an item can’t be picked.
+
 ##Build delivery method##
 
 * The build delivery method is done manually by the Code responsible when the group decides if we are ready to build 
