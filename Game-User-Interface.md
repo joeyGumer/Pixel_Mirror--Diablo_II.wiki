@@ -71,5 +71,5 @@ On the top left corner of the screen there is a number that will increase every 
 
 
 ### Information windows
-
+![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/label.png)
 In addition to all of these components, the Diablo II's user interface also contains windows that display the name and the information of the objects found by the player and also information about buttons of the **minipanel** and the stats of the **character's stats window** (set C by default). The mouse has also a different aspect that change if the player clicks somewhere within the game screen in any level including the **game menu**.
