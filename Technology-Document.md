@@ -214,9 +214,6 @@ Releases of each version of the game
 * Fully functional skills.
 * Improve skills if upgraded more than once (from level 1 to level 5).
 * Spells with particles.
-* Item sprites.
-* Drop sprite.
-* Inventory sprite.
 * Save & Load.
 * Game balancing.
 * Feedback.
