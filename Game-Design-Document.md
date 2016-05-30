@@ -271,35 +271,34 @@ Intrinsic to the Vampire's arsenal of abilities is her incredible prowess in the
 * Prerequisites: None
 * Improvement: The Vampire can form a protective skin of coagulated blood to reduce received damage. This spell will spend Blood Charge per second, when charges reach zero or have passed their time effect, the bonus will disappear. [Improvement]
 
-###Summoning
+###Night passives
 
-**· Raise Wolf:**
+* **Shadows walker:**
 
 * Required Pure Blood: 1.500
 * Prerequisites: None
-* From an early age, Vampires are taught to communicate with wolves. This spell allows you to ask for help from a member of the herd.
+* Becoming momentarily invisible and untargetable. When time reach zero or the player attacks an enemy, the skill will stop.
 
-**· Blood Golem:**
+* **Undead:**
 
 * Required Pure Blood: 2.500
-* Prerequisites: Raise Wolf or Raise Blood Hawk
-* The Vampire can create forms of life through the blood of the many scattered corpses.
-Summon a Golem of blood.
+* Prerequisites: Lust
+* When you receive fatal damage, you instead become immune to damage, gain “x”% increased damage and gain “x” Life per Kill for 4 seconds. This effect may occur once every 60 seconds.
 
-**· Herd of Bats:**
+* **Lust:**
 
 * Required Pure Blood: 1.500
 * Prerequisites: None
-* Invokes a herd of bats in an area, which attack the enemies inside.
+* Your Basic Attack generates an additional Blood Charge, increasing the maximum Life at the same time.
 
-**· Raise Blood Hawk:**
+* **Clotted blood skin:**
 
-* Required Pure Blood: 1.500
-* Prerequisites: Herd of Bats
-* Invokes a Blood Hawk. Faster than the wolf and with a ranged attack.
+* Required Pure Blood: 2.500
+* Prerequisites: Shadows walker
+* The Vampire can form a protective skin of coagulated blood to reduce received damage.
 
-**· Batgirl:**
+* **Night ward:**
 
 * Required Pure Blood: 2.000
 * Prerequisites: None
-* Allows to transform into a giant bat! You will be consuming “x” Blood Charges per second, when it reaches zero return to your humanoid form.
+* As long as you have not taken damage for the last 5 seconds, you gain a protective shield that absorbs the next “x”% of your Life in damage. This effect may occur once every 60 seconds. 
