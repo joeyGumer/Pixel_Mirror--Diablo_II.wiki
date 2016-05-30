@@ -86,10 +86,6 @@ PC that satisfies the next minimum requirements or better:
 
 (these are the requirements of the orignal Diablo II, but, as we are going to do a lot lesser version of it, these requirements will go down, then, this data will be updated)
 
-##Performance budgets##
-
-(_Now in development_)
-
 ##Branching policy##
 
 We will do use of the branching system, but under certain conditions:
@@ -105,9 +101,6 @@ We will do use of the branching system, but under certain conditions:
 ##Version list##
 
 Releases of each version of the game
-
-
-(_Now in development_)
 
 ###Version 0.1###
 *19/03/16*
