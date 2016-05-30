@@ -183,6 +183,20 @@ Unlike Diablo I, where the monsters all stay dead once killed, if you save-and-e
 
 ##Vampire##
 
+###Stats###
+The vampire has stats that are affected by the items that the player obtains and equips. Every bit of information can be found in-game pressing C by default, which opens the stats panel:
+· **Class name:** this shows the name of the class that is being used, in this case, the Vampire class.
+· **Pure blood:** this panel shows the amount of pure blood that the player has. This is the currency used to buy skills  and upgrade them. To do so, it is necessary to press the key S set by default.
+· **Life:** it shows the current and the total life of the character.
+· **Basic attack:** it shows the total basic attack damage of the character.
+· **Vitality:** the vitality increases the maximum life and the life regeneration of the character.
+· **Strength:** the strength increases the basic attack damage and the maximum stamina of the character.
+· **Dexterity:** the dexterity increases the bonus martial damage and the maximum stamina of the character. The bonus martial damage improves the skills from the Martial Blood branch.
+· **Intelligence:** the intelligence increases the bonus spell damage and the maximum blood charges of the character. The bonus spell damage improves the skills from the Blood Spells branch.
+· **Stamina:** it shows the current and the total stamina of the character.
+· **Luck:** the luck increases the quality and quantity of the items dropped by the enemy creatures.
+· **Resistance:** the resistance represents the total armor of the character.
+
 We create three skill trees each with five skills. One based on melee attacks, another on spells and the last on summoning.
 
 ![Martial Blood](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Concept%20Art/Skill_Tree_Martial_Blood.png)
