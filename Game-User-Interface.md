@@ -21,16 +21,15 @@
 ![](https://raw.githubusercontent.com/joeyGumer/Pixel_Mirror--Diablo_II/Wiki_Images/Diablo2/Wiki_Images/Game%20User%20Interface/hud.png)
 * **Life**. It shows the actual character's amount of life.
 
-* **Main attack**.
-     * When pressed, some of the available main attacks that can be assigned are shown over this button.
+* **Main attack**. When pressed, some of the available main attacks that can be assigned are shown over this button.
 
 * **Run button**. When pressed the character will always run, the player will not need to press the run button in order to run.
 
 * **Stamina**. It represents the amount of time that the character can run. At the cities, this bar will not go down.
 
 * **Mini panel**. Panel that shows the options that the player has while playing the game. They are explained below in order of appearance as the image shown above (left to right).
-     * **Character's stats**. The character's stats are: strength, dexterity, life and energy. When the character levels up, a symbol will be shown at the screen that once pressed it will bring the player to that screen. 
-     * **Skill tree**. The character's abilities are shown. When the character levels up, a symbol will be shown at the screen that once pressed it will bring the player to that screen and he will be able to select one per level. 
+     * **Character's stats**. The character's stats are: strength, dexterity, intelligence, vitality, luck, life, stamina and resistance. The items that the player obtains during the playthrough improve or aggraviate those stats. 
+     * **Skill tree**. The character's abilities are shown. When the character gets a certain amount of pure blood, a message will appear reminding him that those pure bloode can be used to unlock or upgrade some skills, pressing S set by default.
      * **Inventory**. The variety of objects that the player has are shown, aside from the caracter's equipment.
      * **Map**. It shows the map on the screen.
      * **Game's menu**. It opens the **game's menu**.
@@ -39,10 +38,9 @@
 
 * **Potions' spaces**. The player has the option to put up to four potions in order to make easier its use.
 
-* **Secondary attack**.
-     * When pressed, some of the available secondary attacks that can be assigned are shown over this button.
+* **Secondary attack**. When pressed, some of the available secondary attacks that can be assigned are shown over this button.
 
-* **Blood charges**. It shows the actual character's amount of blood charges.
+* **Blood charges**. It shows the actual character's amount of blood charges. Those are used to use some skills. Other skills are used to gain those blood charges.
 
 ## Additional comments
 In addition to all of these components, the Diablo II's user interface also contains windows that display the name and the information of the objects found by the player and also information about buttons of the **minipanel** and the stats of the **character's stats window** (set C by default). The mouse has also a different aspect that change if the player clicks somewhere within the game screen in any level including the **game menu**.
