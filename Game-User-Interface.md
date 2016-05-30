@@ -5,7 +5,7 @@
 * **New game**. (It allows the player to play Diablo II: Blood Harvest)
 
 * **Controls**. (A window appears that allows the player to look the controls set by default and change them to ease its use)
-   * If the player clicks on the name function, he will be able to press any other keey and assign that key to the function pressed.
+   * If the player clicks on the name function, he will be able to press any other key and assign that key to the function pressed.
    * If the player presses **Controls** again, the window will disappear. 
 
 * **Exit Diablo II**. (It brings the player to the **desktop**)
