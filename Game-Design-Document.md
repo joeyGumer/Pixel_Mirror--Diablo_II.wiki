@@ -37,6 +37,18 @@ Items will be distributed by their rarity:
 
 ####Item type:
 
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Gems.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Amulets.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Rings.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Runes.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Armor.png)
+
+![](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Game%20Design%20Document/Consumables.png)
+
 ####The equipment areas on your character include:
 * **1 Armor:** This is where you equip any Armor set.
 * **3 Jewelry:** This is where you equip any Jewelry.
