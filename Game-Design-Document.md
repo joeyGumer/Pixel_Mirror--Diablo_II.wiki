@@ -69,46 +69,19 @@ The storyline of Diablo II Blood Harvest is played through permanent death and r
 
 ##Controls##
 
-* **A (or C):** Toggles Character Attributes screen on/off.
-* **B (or I):** Toggles Backpack/Inventory screen on/off.
-* **O:** Toggles Hirable Inventory screen on/off.
-* **W:** Toggles between primary and secondary weapon/shield configurations.
-* **P:** Toggles the Party screen on/off.
-* **M:** Toggles the Message log on/off.
-* **Q:** Toggles the Quest log on/off.
-* **H:** Brings up the Help overlay.
-* **T:** Toggles Skill Tree screen on/off.
-* **S:** Toggles mouse button Skill menu overlay on/off.
-* **F1 through F8:** Readies (or sets) the associated Left or Right Mouse Button Skill.
-* **unassigned:** Eight more skill hotkeys that operate like F1 – F8.
-* **Mouse wheel up:** Scrolls up through all hotkeyed (F1-F8) skills in the Right Mouse Button slot.
-* **Mouse wheel down:** Scrolls down through all hotkeyed (F1-F8) skills in the Right Mouse Button slot.
-* **~:** Toggles a belt larger than 1x4 open/closed.
-* **1, 2, 3, and 4:** Uses the item in that belt slot.
-* **Enter:** Opens/closes In-Game Chat overlay.
-* **Ctrl:** Hold down to run.
+* **Left Mouse Click:** Left Skill / Move character.
+* **Right Mouse Click:** Right Skill.
+* **Mouse Click on item:** Collect item.
+* **C:** Toggles Character Attributes screen on/off.
+* **I:** Toggles Backpack/Inventory screen on/off.
+* **M:** Toggles Minimap screen on/off.
+* **S:** Toggles Skill Tree screen on/off.
 * **R:** Toggles auto-run mode on /off.
-* **Shift:** Hold down while clicking the left or right mouse button to use that skill while standing in place.
-* **Alt:** Highlights all items dropped on the ground.
-* **Z:** Toggle all party member portraits on/off.
-* **Tab:** Toggles the Automap on/off.
-* **V:** Toggles the MiniMap location between upper-left and right corners.
-* **Home:** Centers the fullscreen Automap (if NumLock is off). F9 – Centers the Automap on the player.
-* **F10:** Toggles Automap fading on/off.
-* **F11:** Toggles party member display on/off in Automap.
-* **F12:** Toggles player/NPC name display on/off in the Automap.
-* **Numeric Keypad:** Voice communication (turn NumLock on for the following)
-* **0:** Player character says, "Help!"
-* **1:** Player character says, "Follow me."
-* **2:** Player character says, "For you."
-* **3:** Player character says, "Thanks."
-* **4:** Player character says, "Sorry!"
-* **5:** Player character says, "Bye."
-* **6:** Player character says, "Die Move."
-* **7:** Player character says, "Retreat!"
-* **Print Screen:** Saves the screen to your Diablo II directory as "screenshotX.jpg."
-* **Spacebar:** Cancels all the above screens and overlays to return to gameplay.
-* **N:** Clears all text messages from the screen.
+* **Mouse Click on inventory item:** Pick item.
+* **Mouse Click on HUD item deck:** Drop item on deck.
+* **1, 2, 3, and 4:** Uses the item in that belt slot.
+* **Mouse Click on HUD skill:** Open available skills.
+* **ESC:** Open menu.
 
 ##Vampire##
 
