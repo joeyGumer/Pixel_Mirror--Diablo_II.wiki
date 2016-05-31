@@ -8,7 +8,7 @@
 
 ##Real-Time Combat
 
-Battle is conducted in real-time, using an isometric oblique top-down viewpoint. Players fight monsters to level their character up and gain better items.
+Battle is conducted in real-time, using an isometric oblique top-down viewpoint. Players fight monsters to upgrade their skills and gain better items.
 
 **Melee Combat:**
 * To attack a monster in the Play Area, move your cursor over the monster and left-click. If you have a melee attack set as your Left Action Icon, your character will move toward the monster and attack it.
