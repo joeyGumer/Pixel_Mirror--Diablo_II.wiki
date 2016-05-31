@@ -14,7 +14,7 @@ Battle is conducted in real-time, using an isometric oblique top-down viewpoint.
 * To attack a monster in the Play Area, move your cursor over the monster and left-click. If you have a melee attack set as your Left Action Icon, your character will move toward the monster and attack it.
 
 **Ranged Combat:**
-* When using a ranged weapon, you to stand, fight, or cast spells while remaining in place.
+* When using a ranged attack, you cast spells while remaining in place.
 
 **Using Skills and Spells:**
 * Your character employs a variety of skills and spells that you activate by using the left and right mouse buttons. You can change which skill or spell is associated with either mouse button by left-clicking on the Left or Right Action Icons.
