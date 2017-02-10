@@ -8,7 +8,7 @@ We are Pixel Mirror, and this our team:
 
 * ![Pep](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Pep.jpg?raw=true) [![Twitter](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Twitter.png?raw=true)](https://twitter.com/JoeyGumersindo)
 
-   **Pep Atencia** - Code
+   **Josep Atencia** - Code
 
 * ![Alexis](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Alexis.png?raw=true) [![Twitter](https://github.com/joeyGumer/Pixel_Mirror--Diablo_II/blob/Wiki_Images/Diablo2/Wiki_Images/Welcome%20Page/Twitter.png?raw=true)](https://twitter.com/alcoro13)
 
